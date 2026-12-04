@@ -1,0 +1,28 @@
+name: Revisa els webs municipals
+
+on:
+  schedule:
+    - cron: "0 2 1 * *" # el dia 1 de cada mes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  revisa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Revisa robots.txt, avisos legals i canals
+        run: python recollida/descobreix.py --tot
+      - name: Desa els canvis
+        run: |
+          git config user.name "mapa-cultural-bot"
+          git config user.email "mapa-cultural-bot@users.noreply.github.com"
+          git add dades/directori_fonts.json
+          git diff --cached --quiet || git commit -m "Actualitza el directori de webs municipals"
+          git push
