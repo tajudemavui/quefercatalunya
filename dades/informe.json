@@ -1,45 +1,45 @@
 {
  "actualitzat": "2026-12-04",
- "total": 3205,
+ "total": 3243,
  "global": {
-  "total": 8162,
-  "noves": 2224,
-  "actualitzades": 1945,
-  "retirades": 43,
-  "pes_kb": 399
+  "total": 8200,
+  "noves": 38,
+  "actualitzades": 4150,
+  "retirades": 0,
+  "pes_kb": 401
  },
- "duplicats_eliminats": 212,
+ "duplicats_eliminats": 213,
  "per_tipus": {
   "Festa major": 8,
-  "Concert": 471,
-  "Espectacle": 566,
+  "Concert": 473,
+  "Espectacle": 568,
   "Contacontes": 207,
   "Correbars": 0,
   "Festa alternativa": 1,
-  "Concurs": 21,
-  "Cultura popular": 265,
+  "Concurs": 22,
+  "Cultura popular": 268,
   "Festival": 104,
-  "Fira": 145,
-  "Exposició": 276,
+  "Fira": 149,
+  "Exposició": 277,
   "Ball": 42,
   "Cinema": 91,
   "Tallers": 69,
-  "Visites i sortides": 158,
+  "Visites i sortides": 160,
   "Xerrades i llibres": 182,
-  "Altres": 599
+  "Altres": 622
  },
  "per_provincia": {
-  "Barcelona": 2330,
-  "Girona": 496,
-  "Tarragona": 215,
-  "Lleida": 164
+  "Barcelona": 2358,
+  "Girona": 498,
+  "Tarragona": 222,
+  "Lleida": 165
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
    "massa_llarga": 128,
-   "ok": 1102,
+   "ok": 1104,
    "no_cultural": 9,
    "sense_ubicacio": 14
   },
@@ -96,9 +96,9 @@
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
-   "sense_tipus": 476,
+   "sense_tipus": 478,
    "no_cultural": 12,
-   "ok": 381,
+   "ok": 384,
    "massa_llarga": 5
   },
   {
@@ -119,7 +119,7 @@
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "ok": 14,
+   "ok": 12,
    "sense_tipus": 2,
    "no_cultural": 1
   },
@@ -206,9 +206,9 @@
    "font": "Webs municipals (directori)",
    "estat": "correcta",
    "no_cultural": 455,
-   "ok": 1278,
-   "fora_de_dates": 2147,
-   "massa_llarga": 7
+   "ok": 1301,
+   "fora_de_dates": 2128,
+   "massa_llarga": 6
   }
  ]
 }

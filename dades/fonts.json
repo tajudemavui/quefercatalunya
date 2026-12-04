@@ -2,7 +2,7 @@
 {
 "font": "Agenda Cultural de Catalunya (Generalitat)",
 "web": "https://agenda.cultura.gencat.cat/",
-"activitats": 1799,
+"activitats": 1801,
 "local": false,
 "no_comercial": false
 },
@@ -65,14 +65,14 @@
 {
 "font": "Ajuntament d'Avià",
 "web": "https://www.avia.cat/",
-"activitats": 1,
+"activitats": 2,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament d'Esparreguera",
 "web": "https://www.esparreguera.cat/",
-"activitats": 22,
+"activitats": 23,
 "local": true,
 "no_comercial": false
 },
@@ -317,7 +317,7 @@
 {
 "font": "Ajuntament de Castelló d'Empúries",
 "web": "https://www.castello.cat/",
-"activitats": 17,
+"activitats": 18,
 "local": true,
 "no_comercial": false
 },
@@ -338,7 +338,7 @@
 {
 "font": "Ajuntament de Castellví de Rosanes",
 "web": "https://www.castellviderosanes.cat/",
-"activitats": 26,
+"activitats": 27,
 "local": true,
 "no_comercial": false
 },
@@ -387,7 +387,7 @@
 {
 "font": "Ajuntament de Constantí",
 "web": "https://web.constanti.cat/",
-"activitats": 23,
+"activitats": 24,
 "local": true,
 "no_comercial": false
 },
@@ -513,7 +513,7 @@
 {
 "font": "Ajuntament de Girona",
 "web": "https://web.girona.cat/",
-"activitats": 516,
+"activitats": 518,
 "local": true,
 "no_comercial": false
 },
@@ -688,7 +688,7 @@
 {
 "font": "Ajuntament de Manresa",
 "web": "https://web.manresa.cat/web",
-"activitats": 19,
+"activitats": 20,
 "local": true,
 "no_comercial": false
 },
@@ -1129,7 +1129,7 @@
 {
 "font": "Ajuntament de Santa Coloma de Cervelló",
 "web": "https://www.santacolomadecervello.cat/",
-"activitats": 17,
+"activitats": 20,
 "local": true,
 "no_comercial": false
 },
@@ -1150,7 +1150,7 @@
 {
 "font": "Ajuntament de Santa Margarida de Montbui",
 "web": "https://www.montbui.cat/",
-"activitats": 11,
+"activitats": 15,
 "local": true,
 "no_comercial": false
 },
@@ -1192,14 +1192,14 @@
 {
 "font": "Ajuntament de Santpedor",
 "web": "https://www.santpedor.cat/",
-"activitats": 32,
+"activitats": 45,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Sitges",
 "web": "https://www.sitges.cat/",
-"activitats": 40,
+"activitats": 41,
 "local": true,
 "no_comercial": false
 },
@@ -1241,7 +1241,7 @@
 {
 "font": "Ajuntament de Tàrrega",
 "web": "https://www.tarrega.cat/",
-"activitats": 37,
+"activitats": 38,
 "local": true,
 "no_comercial": false
 },
@@ -1249,6 +1249,13 @@
 "font": "Ajuntament de Tavèrnoles",
 "web": "https://www.tavernoles.cat",
 "activitats": 11,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tivissa",
+"web": "https://www.tivissa.cat/",
+"activitats": 5,
 "local": true,
 "no_comercial": false
 },
@@ -1276,7 +1283,7 @@
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 28,
+"activitats": 29,
 "local": true,
 "no_comercial": false
 },
