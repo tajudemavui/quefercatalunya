@@ -8,7 +8,7 @@
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
   <link rel="stylesheet" href="vendor/flatpickr/flatpickr.min.css">
-  <link rel="stylesheet" href="assets/estil.css?v=20261118b">
+  <link rel="stylesheet" href="assets/estil.css?v=20261204a">
 </head>
 <body>
   <div id="mapa" role="application" aria-label="Mapa de Catalunya amb les activitats culturals"></div>
@@ -74,10 +74,14 @@
 
   <button id="obre-suma" class="suma-flotant">Suma-t'hi!</button>
 
-  <div class="capes" role="group" aria-label="Fons del mapa">
-    <button data-capa="mapa" aria-pressed="true">Mapa</button>
-    <button data-capa="orto" aria-pressed="false">Ortofoto</button>
+  <div class="controls-mapa">
+    <button id="ubicacio" class="ubicacio">On ets tu</button>
+    <div class="capes" role="group" aria-label="Fons del mapa">
+      <button data-capa="mapa" aria-pressed="true">Mapa</button>
+      <button data-capa="orto" aria-pressed="false">Ortofoto</button>
+    </div>
   </div>
+  <p id="avis-ubicacio" class="avis-ubicacio" role="status" hidden></p>
 
   <!-- Espai reservat per a promocions: s'activa afegint la classe amb-promocions al body. -->
   <aside id="promocions" aria-label="Promocions" hidden></aside>
@@ -109,6 +113,7 @@
     <p class="nota">Les activitats provenen de fonts públiques i es mostren tal com les publiquen, amb un enllaç a l'original. No en podem garantir l'exactitud ni els canvis d'última hora: la informació vàlida és sempre la de la font. Els continguts i els drets són dels seus titulars.</p>
     <h3>Privacitat</h3>
     <p class="nota">Aquest web no fa servir galetes pròpies, no té comptes d'usuari i no guarda cap dada de qui el visita. Com qualsevol web, el servei que l'allotja (GitHub) i el que serveix el mapa de fons (Institut Cartogràfic i Geològic de Catalunya) reben l'adreça IP i les dades tècniques de la connexió.</p>
+    <p class="nota">Botó «On ets tu»: la teva ubicació només s'usa al teu dispositiu i només quan prems el botó; no la guardem ni l'enviem enlloc. El mapa de fons el serveix l'ICGC, que, com qualsevol web, rep l'adreça IP i la zona del mapa que es carrega.</p>
     <p class="nota">Si ens escrius, per exemple amb «Suma-t'hi!», farem servir el teu correu i el que ens enviïs només per respondre't i revisar la proposta. Pots demanar que ho esborrem escrivint a la mateixa adreça.</p>
     <form method="dialog"><button class="principal">Tanca</button></form>
   </dialog>
@@ -139,6 +144,6 @@
   <script src="vendor/markercluster/leaflet.markercluster.js"></script>
   <script src="vendor/flatpickr/flatpickr.min.js"></script>
   <script src="vendor/flatpickr/cat.js"></script>
-  <script src="assets/app.js?v=20261119a"></script>
+  <script src="assets/app.js?v=20261204a"></script>
 </body>
 </html>
