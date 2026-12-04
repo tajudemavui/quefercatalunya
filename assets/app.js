@@ -416,6 +416,46 @@ function creaClicMapa() {
   });
 }
 
+/* «On ets tu»: el navegador demana permís en prémer el botó. La posició només es fa servir aquí:
+   no es desa ni s'envia enlloc. Si el permís ja està denegat, cap web pot tornar a demanar-lo. */
+const AVISOS_UBICACIO = {
+  1: "El navegador té la ubicació bloquejada per a aquest web. Per activar-la, toca la icona del cadenat o de configuració de la barra d'adreces, posa «Ubicació» a «Permet» i torna a prémer «On ets tu». Comprova també que la ubicació del dispositiu estigui activada.",
+  2: "No s'ha pogut saber on ets. Comprova que la ubicació del dispositiu estigui activada i torna-ho a provar.",
+  3: "La ubicació ha trigat massa a arribar. Torna-ho a provar.",
+};
+let tancaAvis;
+
+function avisUbicacio(text) {
+  const avis = $("avis-ubicacio");
+  avis.textContent = text || "";
+  avis.hidden = !text;
+  clearTimeout(tancaAvis);
+  if (text) tancaAvis = setTimeout(() => { avis.hidden = true; }, 15000);
+}
+
+function demanaUbicacio() {
+  const boto = $("ubicacio");
+  if (!navigator.geolocation || !window.isSecureContext) {
+    avisUbicacio("Aquest navegador no permet fer servir la ubicació.");
+    return;
+  }
+  avisUbicacio("");
+  boto.disabled = true;
+  boto.textContent = "Buscant…";
+  const acaba = () => { boto.disabled = false; boto.textContent = "On ets tu"; };
+  navigator.geolocation.getCurrentPosition((pos) => {
+    acaba();
+    const punt = { lat: pos.coords.latitude, lon: pos.coords.longitude };
+    const proper = municipiProper(punt);
+    const aprop = proper && distanciaKm(punt, proper) < 30;
+    if (compacte.matches) plegaPanell(true);
+    triaOrigen({ ...punt, nom: aprop ? `La teva ubicació (${proper.nom})` : "La teva ubicació" });
+  }, (err) => {
+    acaba();
+    avisUbicacio(AVISOS_UBICACIO[err.code] || AVISOS_UBICACIO[2]);
+  }, { enableHighAccuracy: false, timeout: 15000, maximumAge: 60000 });
+}
+
 function enquadra(cercle) {
   mapa.flyToBounds(cercle.getBounds(), { paddingTopLeft: [panellObert() ? 340 : 20, compacte.matches ? 84 : 20], duration: 0.8 });
 }
@@ -510,6 +550,8 @@ function creaControls() {
       }
     });
   }
+  $("ubicacio").addEventListener("click", demanaUbicacio);
+  $("avis-ubicacio").addEventListener("click", () => avisUbicacio(""));
   $("plega").addEventListener("click", () => plegaPanell(!$("panell").classList.contains("plegat")));
   $("veure-mapa").addEventListener("click", () => plegaPanell(true));
   $("obre-info").addEventListener("click", () => $("info").showModal());
