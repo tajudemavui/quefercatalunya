@@ -1,0 +1,32 @@
+name: Actualitza les activitats
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # cada dia a les 3.30 h UTC
+  workflow_dispatch: # també es pot llançar a mà des de la pestanya Actions
+
+permissions:
+  contents: write
+
+jobs:
+  actualitza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Comprova les bases de dades
+        run: |
+          python recollida/test_magatzem.py
+          python recollida/test_dies.py
+      - name: Recull les dades
+        run: python recollida/recull.py
+      - name: Desa els canvis
+        run: |
+          git config user.name "mapa-cultural-bot"
+          git config user.email "mapa-cultural-bot@users.noreply.github.com"
+          git add dades
+          git diff --cached --quiet || git commit -m "Actualitza les activitats"
+          git push
