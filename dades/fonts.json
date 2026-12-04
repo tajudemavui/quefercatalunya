@@ -1,0 +1,1528 @@
+[
+{
+"font": "Agenda Cultural de Catalunya (Generalitat)",
+"web": "https://agenda.cultura.gencat.cat/",
+"activitats": 1799,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Abrera",
+"web": "https://www.ajuntamentabrera.cat/",
+"activitats": 22,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Alcanar",
+"web": "https://www.alcanar.cat/",
+"activitats": 12,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Altafulla",
+"web": "https://altafulla.cat/",
+"activitats": 47,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Amposta",
+"web": "https://amposta.cat/",
+"activitats": 48,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Arenys de Mar",
+"web": "https://arenysdemar.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Arenys de Munt",
+"web": "https://www.arenysdemunt.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Artés",
+"web": "https://www.artes.cat/",
+"activitats": 26,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Artesa de Segre",
+"web": "https://www.artesadesegre.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Avià",
+"web": "https://www.avia.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Esparreguera",
+"web": "https://www.esparreguera.cat/",
+"activitats": 22,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Estaràs",
+"web": "https://estaras.ddl.net/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Horta de Sant Joan",
+"web": "http://hortadesantjoan.cat/",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Igualada",
+"web": "https://www.igualada.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Òdena",
+"web": "https://www.odena.cat/",
+"activitats": 15,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Olesa de Bonesvalls",
+"web": "https://www.olesadebonesvalls.cat/",
+"activitats": 19,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Olivella",
+"web": "https://www.olivella.cat/",
+"activitats": 18,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Olost",
+"web": "https://www.olost.cat",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Olot",
+"web": "https://www.olot.cat/",
+"activitats": 100,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Orís",
+"web": "https://www.oris.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Oristà",
+"web": "https://www.orista.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Òrrius",
+"web": "https://www.orrius.cat/",
+"activitats": 10,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament d'Ullastrell",
+"web": "https://www.ullastrell.cat/",
+"activitats": 15,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Bagà",
+"web": "https://www.baga.cat/",
+"activitats": 16,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Balenyà",
+"web": "https://www.balenya.cat/",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Barberà del Vallès",
+"web": "https://www.bdv.cat/",
+"activitats": 23,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Barcelona",
+"web": "https://www.barcelona.cat/ca",
+"activitats": 13,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Begues",
+"web": "https://www.begues.cat/",
+"activitats": 26,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Bell-lloc d'Urgell",
+"web": "https://www.bell-lloc.cat/",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Bellvís",
+"web": "https://bellvis.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Borredà",
+"web": "https://www.borreda.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Calaf",
+"web": "https://www.calaf.cat/",
+"activitats": 22,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Calders",
+"web": "https://www.calders.cat/",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Caldes de Montbui",
+"web": "https://www.caldesdemontbui.cat/",
+"activitats": 39,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Calella",
+"web": "https://www.calella.cat/",
+"activitats": 27,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Calldetenes",
+"web": "https://www.calldetenes.cat/",
+"activitats": 27,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Canovelles",
+"web": "https://www.canovelles.cat/",
+"activitats": 29,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cànoves i Samalús",
+"web": "https://www.canovesisamalus.cat/",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Capellades",
+"web": "https://www.capellades.cat/",
+"activitats": 31,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cardedeu",
+"web": "https://www.cardedeu.cat/",
+"activitats": 59,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellar del Vallès",
+"web": "https://dadesobertes.seu-e.cat/dataset/castellardelvalles-agenda-d-activitats-realitzades",
+"activitats": 117,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellbell i el Vilar",
+"web": "https://www.castellbellielvilar.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellcir",
+"web": "https://www.castellcir.cat/",
+"activitats": 12,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellet i la Gornal",
+"web": "https://www.castelletilagornal.cat",
+"activitats": 18,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellnou de Bages",
+"web": "https://www.castellnoudebages.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castelló d'Empúries",
+"web": "https://www.castello.cat/",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellolí",
+"web": "https://www.castelloli.cat",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellterçol",
+"web": "https://www.castelltersol.cat/",
+"activitats": 10,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Castellví de Rosanes",
+"web": "https://www.castellviderosanes.cat/",
+"activitats": 26,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cercs",
+"web": "https://www.cercs.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cerdanyola del Vallès",
+"web": "http://www.cerdanyola.cat",
+"activitats": 47,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cervelló",
+"web": "https://www.cervello.cat/",
+"activitats": 26,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cervera",
+"web": "https://cervera.cat",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Collbató",
+"web": "https://www.collbato.cat/",
+"activitats": 20,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Collsuspina",
+"web": "https://www.collsuspina.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Constantí",
+"web": "https://web.constanti.cat/",
+"activitats": 23,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Corbera de Llobregat",
+"web": "https://www.corberadellobregat.cat/",
+"activitats": 24,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Creixell",
+"web": "https://www.creixell.cat/",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Cubelles",
+"web": "https://www.cubelles.cat/",
+"activitats": 34,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Dosrius",
+"web": "https://www.dosrius.cat/",
+"activitats": 9,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Figaró-Montmany",
+"web": "https://www.figaro-montmany.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Flix",
+"web": "https://www.flix.cat",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Fogars de la Selva",
+"web": "https://www.fogarsdelaselva.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Fogars de Montclús",
+"web": "https://www.fogarsdemontclus.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Folgueroles",
+"web": "https://www.folgueroles.cat/",
+"activitats": 22,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Fonollosa",
+"web": "https://www.fonollosa.cat/",
+"activitats": 26,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Font-rubí",
+"web": "https://www.font-rubi.cat",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Gaià",
+"web": "https://www.gaia.cat/",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Gandesa",
+"web": "https://gandesa.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Garcia",
+"web": "https://www.garcia.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Gavà",
+"web": "https://dadesobertes.seu-e.cat/dataset/gava-agenda-de-la-ciutat-agenda-de-la-ciudad",
+"activitats": 19,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Gelida",
+"web": "https://www.gelida.cat/",
+"activitats": 12,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Ginestar",
+"web": "https://www.ginestar.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Girona",
+"web": "https://web.girona.cat/",
+"activitats": 516,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Gurb",
+"web": "https://www.gurb.cat/",
+"activitats": 23,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de l'Albiol",
+"web": "https://albiol.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de l'Ametlla del Vallès",
+"web": "https://www.ametlla.cat/",
+"activitats": 28,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de l'Esquirol",
+"web": "http://www.lesquirol.cat",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de l'Hospitalet de Llobregat",
+"web": "http://www.l-h.cat",
+"activitats": 10,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Canonja",
+"web": "https://www.lacanonja.cat/",
+"activitats": 18,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Granada",
+"web": "https://www.lagranada.cat",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Llagosta",
+"web": "https://www.llagosta.cat/",
+"activitats": 21,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Pobla de Claramunt",
+"web": "https://www.lapobladeclaramunt.cat/",
+"activitats": 12,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Pobla de Lillet",
+"web": "https://www.poblalillet.cat/",
+"activitats": 24,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Pobla de Segur",
+"web": "https://www.lapobladesegur.cat/ca/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de la Torre de Claramunt",
+"web": "https://www.latorredeclaramunt.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de les Borges Blanques",
+"web": "https://www.lesborgesblanques.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de les Cabanyes",
+"web": "https://www.lescabanyes.cat/",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de les Franqueses del Vallès",
+"web": "https://www.lesfranqueses.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de les Masies de Voltregà",
+"web": "https://www.lesmasiesdevoltrega.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Lleida",
+"web": "https://www.paeria.cat/",
+"activitats": 11,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Lliçà de Vall",
+"web": "https://www.llissadevall.cat/",
+"activitats": 13,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Llinars del Vallès",
+"web": "https://www.llinarsdelvalles.cat",
+"activitats": 13,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Lloret de Mar",
+"web": "https://www.lloret.cat/ca",
+"activitats": 27,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Lluçà",
+"web": "https://www.lluca.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Malgrat de Mar",
+"web": "https://www.ajmalgrat.cat/",
+"activitats": 20,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Malla",
+"web": "https://www.malla-osona.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Manlleu",
+"web": "https://www.manlleu.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Manresa",
+"web": "https://web.manresa.cat/web",
+"activitats": 19,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Marganell",
+"web": "https://www.marganell.cat",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Martorelles",
+"web": "https://www.martorelles.cat/",
+"activitats": 41,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Mataró",
+"web": "https://www.mataro.cat/",
+"activitats": 42,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Mediona",
+"web": "https://mediona.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Monistrol de Montserrat",
+"web": "https://www.monistroldemontserrat.cat/",
+"activitats": 8,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Mont-roig del Camp",
+"web": "https://mont-roig.cat",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Montcada i Reixac",
+"web": "https://www.montcada.cat/",
+"activitats": 35,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Montclar",
+"web": "https://www.montclar.cat",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Montesquiu",
+"web": "https://www.montesquiu.cat/",
+"activitats": 15,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Montmajor",
+"web": "https://www.montmajor.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Montornès del Vallès",
+"web": "https://www.montornes.cat",
+"activitats": 27,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Montseny",
+"web": "https://www.montseny.cat/",
+"activitats": 10,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Mura",
+"web": "https://www.mura.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Navarcles",
+"web": "https://www.navarcles.cat/",
+"activitats": 35,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Pacs del Penedès",
+"web": "https://www.pacsdelpenedes.cat/",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Palamós i Sant Joan",
+"web": "https://www.palamos.cat:443/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Pallejà",
+"web": "https://www.palleja.cat/",
+"activitats": 8,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Parets del Vallès",
+"web": "https://www.parets.cat/",
+"activitats": 35,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Perafita",
+"web": "https://www.perafita.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Piera",
+"web": "https://www.viladepiera.cat",
+"activitats": 25,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Polinyà",
+"web": "https://www.polinya.cat/",
+"activitats": 35,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Puig-reig",
+"web": "https://puig-reig.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Puigdàlber",
+"web": "https://www.puigdalber.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Pujalt",
+"web": "https://www.pujalt.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Rellinars",
+"web": "https://www.rellinars.cat/",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Ripollet",
+"web": "https://www.ripollet.cat/",
+"activitats": 54,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Riudecols",
+"web": "https://www.riudecols.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Rupit i Pruit",
+"web": "https://www.rupitpruit.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Saldes",
+"web": "https://www.saldes.cat/",
+"activitats": 11,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Agustí de Lluçanès",
+"web": "https://www.santagustidellucanes.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Andreu de la Barca",
+"web": "https://www.sabarca.cat/",
+"activitats": 14,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Antoni de Vilamajor",
+"web": "https://www.santantonidevilamajor.cat/",
+"activitats": 29,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Bartomeu del Grau",
+"web": "https://www.sbg.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Boi de Llobregat",
+"web": "https://www.santboi.cat/",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Cebrià de Vallalta",
+"web": "https://www.stcebria.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Climent de Llobregat",
+"web": "https://www.santclimentdellobregat.cat/",
+"activitats": 14,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Cugat Sesgarrigues",
+"web": "https://www.santcugatsesgarrigues.cat/",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Esteve de Palautordera",
+"web": "https://www.santestevedepalautordera.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Esteve Sesrovires",
+"web": "https://www.sesrovires.cat/",
+"activitats": 27,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Feliu de Codines",
+"web": "https://www.santfeliudecodines.cat",
+"activitats": 23,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Feliu de Llobregat",
+"web": "https://dadesobertes.seu-e.cat/dataset/sant-feliu-de-llobregat-llistat-d-esdeveniments-diaris",
+"activitats": 33,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Feliu Sasserra",
+"web": "https://www.santfeliusasserra.cat/",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Hilari Sacalm",
+"web": "https://www.santhilari.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Hipòlit de Voltregà",
+"web": "https://www.santhipolitdevoltrega.cat/",
+"activitats": 13,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Joan de Vilatorrada",
+"web": "https://www.santjoanvilatorrada.cat/",
+"activitats": 8,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Julià de Vilatorta",
+"web": "https://www.vilatorta.cat/",
+"activitats": 27,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Llorenç Savall",
+"web": "https://www.savall.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Martí d'Albars",
+"web": "https://www.santmartidalbars.cat/",
+"activitats": 9,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Martí de Tous",
+"web": "https://www.tous.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Martí Sarroca",
+"web": "https://www.santmartisarroca.cat/",
+"activitats": 20,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Martí Sesgueioles",
+"web": "https://www.sesgueioles.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Pere de Riudebitlles",
+"web": "https://www.santperederiudebitlles.cat/",
+"activitats": 33,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Pere de Torelló",
+"web": "http://www.stpere.cat",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Pere de Vilamajor",
+"web": "https://www.vilamajor.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Quirze de Besora",
+"web": "https://www.ajsantquirze.cat/",
+"activitats": 23,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Quirze del Vallès",
+"web": "https://www.santquirzevalles.cat/",
+"activitats": 57,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Sadurní d'Osormort",
+"web": "https://www.santsadurnidosormort.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Salvador de Guardiola",
+"web": "https://www.santsalvadordeguardiola.cat/",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Vicenç de Castellet",
+"web": "https://www.svc.cat/",
+"activitats": 29,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Vicenç de Montalt",
+"web": "https://www.svmontalt.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Vicenç de Torelló",
+"web": "https://santvicencdetorello.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sant Vicenç dels Horts",
+"web": "https://svh.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Coloma de Cervelló",
+"web": "https://www.santacolomadecervello.cat/",
+"activitats": 17,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Eugènia de Berga",
+"web": "https://www.santaeugenia.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Eulàlia de Riuprimer",
+"web": "https://www.santaeulaliariuprimer.cat",
+"activitats": 8,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Margarida de Montbui",
+"web": "https://www.montbui.cat/",
+"activitats": 11,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Maria d'Oló",
+"web": "https://www.olo.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Maria de Merlès",
+"web": "https://www.santamariademerles.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Maria de Miralles",
+"web": "https://www.santamariademiralles.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Maria de Palautordera",
+"web": "https://www.smpalautordera.cat/",
+"activitats": 36,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santa Perpètua de Mogoda",
+"web": "https://www.staperpetua.cat/",
+"activitats": 22,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Santpedor",
+"web": "https://www.santpedor.cat/",
+"activitats": 32,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sitges",
+"web": "https://www.sitges.cat/",
+"activitats": 40,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Solsona",
+"web": "http://www.ajsolsona.cat",
+"activitats": 35,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sora",
+"web": "https://www.sora.cat",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Sort",
+"web": "https://sort.cat",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Taradell",
+"web": "https://www.taradell.cat/",
+"activitats": 11,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tarragona",
+"web": "https://dadesobertes.seu-e.cat/dataset/tarragona-activitats-culturals-a-tarragona",
+"activitats": 38,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tàrrega",
+"web": "https://www.tarrega.cat/",
+"activitats": 37,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tavèrnoles",
+"web": "https://www.tavernoles.cat",
+"activitats": 11,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tona",
+"web": "https://tona.cat/",
+"activitats": 53,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Torrelavit",
+"web": "https://www.torrelavit.cat/",
+"activitats": 20,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Torrelles de Llobregat",
+"web": "https://www.torrelles.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tortosa",
+"web": "https://www2.tortosa.cat/",
+"activitats": 28,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Tossa de Mar",
+"web": "https://www.tossademar.cat/ca/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vacarisses",
+"web": "https://www.vacarisses.cat/",
+"activitats": 38,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vallcebre",
+"web": "https://www.vallcebre.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vallirana",
+"web": "https://www.vallirana.cat/",
+"activitats": 16,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vallromanes",
+"web": "https://www.vallromanes.cat/",
+"activitats": 13,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
+"web": "https://www.vandellos-hospitalet.cat/",
+"activitats": 33,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vila-seca",
+"web": "https://vila-seca.cat/ca/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Viladecans",
+"web": "https://www.viladecans.cat/ca",
+"activitats": 61,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Viladecavalls",
+"web": "https://www.viladecavalls.cat/",
+"activitats": 29,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vilafranca del Penedès",
+"web": "https://www.vilafranca.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vilalba Sasserra",
+"web": "https://www.vilalbasasserra.cat/",
+"activitats": 3,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vilanova del Camí",
+"web": "https://www.vilanovadelcami.cat/",
+"activitats": 39,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vilanova del Vallès",
+"web": "https://www.vilanovadelvalles.cat/",
+"activitats": 22,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vilanova i la Geltrú",
+"web": "https://www.vilanova.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament de Vilobí del Penedès",
+"web": "https://www.vilobi.cat/",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament del Bruc",
+"web": "https://www.bruc.cat/",
+"activitats": 34,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament del Brull",
+"web": "https://www.elbrull.cat/",
+"activitats": 4,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament del Pla del Penedès",
+"web": "https://www.elpladelpenedes.cat/",
+"activitats": 5,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament del Pont de Vilomara i Rocafort",
+"web": "https://www.elpont.cat/",
+"activitats": 34,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Ajuntament del Prat de Llobregat",
+"web": "https://www.elprat.cat/",
+"activitats": 13,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Calendari de fires de Catalunya (Generalitat)",
+"web": "https://analisi.transparenciacatalunya.cat/d/vm32-przc",
+"activitats": 279,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Consell Comarcal de l'Alt Camp",
+"web": "http://www.altcamp.cat",
+"activitats": 2,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Consell Comarcal del Baix Penedès",
+"web": "https://baixpenedes.cat/recerca/",
+"activitats": 16,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Consell Comarcal del Garraf",
+"web": "https://www.ccgarraf.cat/",
+"activitats": 1,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Consell Comarcal del Pla d'Urgell",
+"web": "https://dadesobertes.seu-e.cat/dataset/ccpladurgell-agenda-cultural",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Diputació de Barcelona · Biblioteques",
+"web": "https://dadesobertes.diba.cat/",
+"activitats": 1111,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Diputació de Barcelona · Exposicions",
+"web": "https://dadesobertes.diba.cat/",
+"activitats": 17,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Diputació de Barcelona · Museus",
+"web": "https://dadesobertes.diba.cat/",
+"activitats": 59,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Diputació de Barcelona · Parcs naturals",
+"web": "https://dadesobertes.diba.cat/",
+"activitats": 73,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Diputació de Barcelona · Teatres i auditoris",
+"web": "https://dadesobertes.diba.cat/",
+"activitats": 664,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Diputació de Barcelona · Turisme",
+"web": "https://dadesobertes.diba.cat/",
+"activitats": 191,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Entitat Municipal Descentralitzada de Sant Miquel de Balenyà",
+"web": "https://www.smbalenya.cat/",
+"activitats": 6,
+"local": true,
+"no_comercial": false
+},
+{
+"font": "Joventuts Musicals de Catalunya",
+"web": "https://federacio.joventutsmusicals.cat/",
+"activitats": 55,
+"local": false,
+"no_comercial": true
+},
+{
+"font": "SomSardana (Confederació Sardanista de Catalunya)",
+"web": "https://somsardana.cat/",
+"activitats": 168,
+"local": false,
+"no_comercial": false
+},
+{
+"font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
+"web": "https://xtac.ateneus.cat/",
+"activitats": 6,
+"local": false,
+"no_comercial": false
+}
+]

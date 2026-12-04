@@ -1,0 +1,214 @@
+{
+ "actualitzat": "2026-12-04",
+ "total": 3205,
+ "global": {
+  "total": 8162,
+  "noves": 2224,
+  "actualitzades": 1945,
+  "retirades": 43,
+  "pes_kb": 399
+ },
+ "duplicats_eliminats": 212,
+ "per_tipus": {
+  "Festa major": 8,
+  "Concert": 471,
+  "Espectacle": 566,
+  "Contacontes": 207,
+  "Correbars": 0,
+  "Festa alternativa": 1,
+  "Concurs": 21,
+  "Cultura popular": 265,
+  "Festival": 104,
+  "Fira": 145,
+  "Exposició": 276,
+  "Ball": 42,
+  "Cinema": 91,
+  "Tallers": 69,
+  "Visites i sortides": 158,
+  "Xerrades i llibres": 182,
+  "Altres": 599
+ },
+ "per_provincia": {
+  "Barcelona": 2330,
+  "Girona": 496,
+  "Tarragona": 215,
+  "Lleida": 164
+ },
+ "fonts": [
+  {
+   "font": "Agenda Cultural de Catalunya (Generalitat)",
+   "estat": "correcta",
+   "massa_llarga": 128,
+   "ok": 1102,
+   "no_cultural": 9,
+   "sense_ubicacio": 14
+  },
+  {
+   "font": "Calendari de fires de Catalunya (Generalitat)",
+   "estat": "correcta",
+   "ok": 285,
+   "sense_ubicacio": 31,
+   "fora_de_dates": 32
+  },
+  {
+   "font": "Diputació de Barcelona · Teatres i auditoris",
+   "estat": "correcta",
+   "ok": 394
+  },
+  {
+   "font": "Diputació de Barcelona · Turisme",
+   "estat": "correcta",
+   "sense_tipus": 147,
+   "ok": 130,
+   "massa_llarga": 11,
+   "no_cultural": 2
+  },
+  {
+   "font": "Diputació de Barcelona · Biblioteques",
+   "estat": "correcta",
+   "sense_tipus": 499,
+   "no_cultural": 242,
+   "ok": 563,
+   "fora_de_dates": 2,
+   "sense_ubicacio": 4,
+   "massa_llarga": 3
+  },
+  {
+   "font": "Diputació de Barcelona · Museus",
+   "estat": "correcta",
+   "ok": 26,
+   "sense_tipus": 12,
+   "massa_llarga": 5
+  },
+  {
+   "font": "Diputació de Barcelona · Parcs naturals",
+   "estat": "correcta",
+   "sense_tipus": 48,
+   "ok": 41,
+   "massa_llarga": 3
+  },
+  {
+   "font": "Diputació de Barcelona · Exposicions",
+   "estat": "correcta",
+   "ok": 13,
+   "massa_llarga": 1
+  },
+  {
+   "font": "Ajuntament de Girona",
+   "estat": "correcta",
+   "sense_tipus": 476,
+   "no_cultural": 12,
+   "ok": 381,
+   "massa_llarga": 5
+  },
+  {
+   "font": "Ajuntament d'Olot",
+   "estat": "correcta",
+   "sense_tipus": 25,
+   "ok": 59,
+   "no_cultural": 2,
+   "fora_de_dates": 21
+  },
+  {
+   "font": "Ajuntament de Lloret de Mar",
+   "estat": "correcta",
+   "fora_de_dates": 8,
+   "ok": 11,
+   "sense_tipus": 11
+  },
+  {
+   "font": "Ajuntament de Tàrrega",
+   "estat": "correcta",
+   "ok": 14,
+   "sense_tipus": 2,
+   "no_cultural": 1
+  },
+  {
+   "font": "Ajuntament de Sort",
+   "estat": "correcta",
+   "ok": 3,
+   "sense_tipus": 2,
+   "fora_de_dates": 2
+  },
+  {
+   "font": "Ajuntament d'Amposta",
+   "estat": "correcta",
+   "fora_de_dates": 8,
+   "ok": 41,
+   "sense_tipus": 26,
+   "no_cultural": 5
+  },
+  {
+   "font": "Ajuntament de Cervera",
+   "estat": "correcta",
+   "ok": 10,
+   "sense_tipus": 4
+  },
+  {
+   "font": "Ajuntament de Tarragona",
+   "estat": "correcta",
+   "fora_de_dates": 73758,
+   "massa_llarga": 34,
+   "ok": 108,
+   "sense_tipus": 36,
+   "no_cultural": 9
+  },
+  {
+   "font": "Ajuntament de Sant Feliu de Llobregat",
+   "estat": "correcta",
+   "ok": 188,
+   "sense_tipus": 29,
+   "no_cultural": 4
+  },
+  {
+   "font": "Ajuntament de Gavà",
+   "estat": "correcta",
+   "ok": 10,
+   "sense_tipus": 6,
+   "no_cultural": 1,
+   "fora_de_dates": 149
+  },
+  {
+   "font": "Ajuntament de Castellar del Vallès",
+   "estat": "correcta",
+   "sense_tipus": 62,
+   "ok": 79,
+   "fora_de_dates": 59,
+   "no_cultural": 5,
+   "massa_llarga": 3
+  },
+  {
+   "font": "Consell Comarcal del Pla d'Urgell",
+   "estat": "correcta",
+   "ok": 3,
+   "fora_de_dates": 11,
+   "sense_tipus": 2
+  },
+  {
+   "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
+   "estat": "correcta",
+   "sense_ubicacio": 11,
+   "ok": 6
+  },
+  {
+   "font": "SomSardana (Confederació Sardanista de Catalunya)",
+   "estat": "correcta",
+   "ok": 111,
+   "sense_ubicacio": 8
+  },
+  {
+   "font": "Joventuts Musicals de Catalunya",
+   "estat": "correcta",
+   "fora_de_dates": 22,
+   "ok": 41
+  },
+  {
+   "font": "Webs municipals (directori)",
+   "estat": "correcta",
+   "no_cultural": 455,
+   "ok": 1278,
+   "fora_de_dates": 2147,
+   "massa_llarga": 7
+  }
+ ]
+}

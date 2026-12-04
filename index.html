@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa Cultural de Catalunya</title>
+  <meta name="description" content="Troba festes majors, concerts, espectacles, contacontes i altres activitats culturals a prop teu, arreu de Catalunya.">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
+  <link rel="stylesheet" href="vendor/flatpickr/flatpickr.min.css">
+  <link rel="stylesheet" href="assets/estil.css?v=20261118b">
+</head>
+<body>
+  <div id="mapa" role="application" aria-label="Mapa de Catalunya amb les activitats culturals"></div>
+
+  <aside id="panell" aria-label="Cerca i filtres">
+    <header class="capcalera">
+      <div>
+        <h1>Mapa Cultural de Catalunya</h1>
+        <p id="recompte" aria-live="polite">Carregant activitats…</p>
+      </div>
+      <button id="plega" class="boto-icona" aria-expanded="true" aria-controls="filtres" title="Mostra o amaga els filtres">
+        <span aria-hidden="true">▾</span><span class="ocult">Filtres</span>
+      </button>
+    </header>
+
+    <div id="filtres">
+      <section>
+        <label class="titol-seccio" for="cerca">Des d'on?</label>
+        <div class="cerca">
+          <input id="cerca" type="search" placeholder="Escriu una població" autocomplete="off"
+                 role="combobox" aria-expanded="false" aria-controls="suggeriments" aria-autocomplete="list">
+          <ul id="suggeriments" role="listbox" hidden></ul>
+        </div>
+        <p class="ajuda">O clica qualsevol punt del mapa. <button id="esborra-origen" class="enllac" hidden>Esborra</button></p>
+        <label class="titol-seccio" for="tram">Distància</label>
+        <select id="tram" disabled>
+          <option value="">Tria primer un lloc</option>
+          <option value="0-5">0-5 km</option>
+          <option value="5-10">6-10 km</option>
+          <option value="10-20">11-20 km</option>
+          <option value="20-50">21-50 km</option>
+          <option value="50-100">51-100 km</option>
+        </select>
+      </section>
+
+      <section>
+        <span class="titol-seccio">Quan</span>
+        <label class="fila-dia">Tria un dia o un període <input id="dia" type="text" aria-label="Tria un dia o un període"></label>
+        <div class="grup-botons" role="group" aria-label="Període">
+          <button data-periode="7" aria-pressed="true">Pròxims 7 dies</button>
+          <button data-periode="30" aria-pressed="false">Pròxims 30 dies</button>
+        </div>
+      </section>
+
+      <section>
+        <label class="fila-check"><input id="infantil" type="checkbox"> Només públic infantil</label>
+      </section>
+
+      <section>
+        <span class="titol-seccio">Tipus d'activitat</span>
+        <button id="tots-tipus" class="enllac">Desmarca-ho tot</button>
+        <div id="llegenda" role="group" aria-label="Tipus d'activitat"></div>
+      </section>
+    </div>
+
+    <div class="accio-mapa"><button id="veure-mapa" class="principal">Veure al mapa</button></div>
+
+    <footer class="peu">
+      <button id="obre-info" class="enllac">Sobre el mapa</button>
+      <span id="actualitzat"></span>
+    </footer>
+  </aside>
+
+  <button id="obre-suma" class="suma-flotant">Suma-t'hi!</button>
+
+  <div class="capes" role="group" aria-label="Fons del mapa">
+    <button data-capa="mapa" aria-pressed="true">Mapa</button>
+    <button data-capa="orto" aria-pressed="false">Ortofoto</button>
+  </div>
+
+  <!-- Espai reservat per a promocions: s'activa afegint la classe amb-promocions al body. -->
+  <aside id="promocions" aria-label="Promocions" hidden></aside>
+
+  <dialog id="info" aria-labelledby="titol-info">
+    <h2 id="titol-info">Sobre el mapa</h2>
+    <p>Aquest mapa recull oferta cultural temporal de Catalunya: festes majors, concerts, espectacles, contacontes, fires i altres activitats.</p>
+    <p>Les dades provenen de fonts públiques i s'actualitzen automàticament, però poden contenir errors o canvis d'última hora. <strong>Consulta sempre l'enllaç de la font abans de desplaçar-te.</strong></p>
+    <p>La cobertura encara és parcial: hi ha més activitats a la província de Barcelona que a la resta del territori, i moltes activitats petites encara no hi surten.</p>
+    <h3>Fonts de les activitats</h3>
+    <p class="nota">Cada activitat cita la seva font i enllaça a la pàgina original. Els textos, les imatges i els drets són dels seus titulars.</p>
+    <ul id="llista-fonts" class="llista-fonts"></ul>
+    <h3>Mapa i dades territorials</h3>
+    <ul class="nota">
+      <li>Fons del mapa, límits territorials i localització d'adreces: © <a href="https://www.icgc.cat/" target="_blank" rel="noopener noreferrer">Institut Cartogràfic i Geològic de Catalunya</a> (CC BY 4.0).</li>
+      <li>Fora de Catalunya: © OpenMapTiles i © col·laboradors d'OpenStreetMap (ODbL) al mapa, i © Esri i altres proveïdors a l'ortofoto.</li>
+      <li>Municipis i webs dels ens locals: Generalitat de Catalunya, <a href="https://analisi.transparenciacatalunya.cat/" target="_blank" rel="noopener noreferrer">dades obertes</a>.</li>
+    </ul>
+    <h3>Programari</h3>
+    <ul class="nota">
+      <li>Leaflet, © Vladimir Agafonkin i CloudMade (BSD-2-Clause).</li>
+      <li>Leaflet.markercluster, © David Leaver (MIT).</li>
+      <li>flatpickr, © Gregory Petrosyan (MIT).</li>
+    </ul>
+    <h3>Retirada o correcció de dades</h3>
+    <p class="nota">Si ets titular d'una font o organitzes una activitat i vols que en retirem o en corregim les dades, escriu a <a class="correu" data-assumpte="Mapa Cultural - Retirada o correcció de dades" href="mailto:tajudemavui@gmail.com">tajudemavui@gmail.com</a> i ho farem el més aviat possible.</p>
+    <h3>Avís legal</h3>
+    <p class="nota">Responsable del web: Brnt RB. El Mapa Cultural de Catalunya és un projecte personal sense afany de lucre. Contacte: <a class="correu" data-assumpte="Mapa Cultural - Contacte" href="mailto:tajudemavui@gmail.com">tajudemavui@gmail.com</a>.</p>
+    <p class="nota">Les activitats provenen de fonts públiques i es mostren tal com les publiquen, amb un enllaç a l'original. No en podem garantir l'exactitud ni els canvis d'última hora: la informació vàlida és sempre la de la font. Els continguts i els drets són dels seus titulars.</p>
+    <h3>Privacitat</h3>
+    <p class="nota">Aquest web no fa servir galetes pròpies, no té comptes d'usuari i no guarda cap dada de qui el visita. Com qualsevol web, el servei que l'allotja (GitHub) i el que serveix el mapa de fons (Institut Cartogràfic i Geològic de Catalunya) reben l'adreça IP i les dades tècniques de la connexió.</p>
+    <p class="nota">Si ens escrius, per exemple amb «Suma-t'hi!», farem servir el teu correu i el que ens enviïs només per respondre't i revisar la proposta. Pots demanar que ho esborrem escrivint a la mateixa adreça.</p>
+    <form method="dialog"><button class="principal">Tanca</button></form>
+  </dialog>
+
+  <dialog id="suma" aria-labelledby="titol-suma">
+    <h2 id="titol-suma">Suma-t'hi!</h2>
+    <p>Organitzes una activitat cultural a Catalunya? Envia-la i, si encaixa, la posarem al mapa.</p>
+    <h3>Què ens cal</h3>
+    <ul>
+      <li>Títol de l'activitat</li>
+      <li>Dia o dies, i hora</li>
+      <li>Lloc i municipi</li>
+      <li>Tipus: concert, espectacle, festa major, contacontes, correbars, fira…</li>
+      <li>Si és per a públic infantil</li>
+      <li>Enllaç amb més informació, si en tens</li>
+      <li>Qui l'organitza</li>
+    </ul>
+    <p class="nota">Només activitats temporals i obertes al públic. Revisem cada proposta abans de publicar-la. Al mapa només hi posarem el títol, les dates, el lloc, el municipi i l'enllaç, i citarem qui l'organitza. En enviar-la, confirmes que aquesta informació es pot publicar al mapa.</p>
+    <p class="nota">Farem servir el teu correu només per respondre't i revisar la proposta. Responsable: Brnt RB.</p>
+    <p><a id="escriu-suma" class="principal boto-enllac correu" data-assumpte="Mapa Cultural - Suma-t'hi" href="mailto:tajudemavui@gmail.com">Escriu el correu</a></p>
+    <p class="nota">Si el botó no obre el teu correu, escriu a tajudemavui@gmail.com amb l'assumpte «Mapa Cultural - Suma-t'hi».</p>
+    <form method="dialog"><button class="principal">Tanca</button></form>
+  </dialog>
+
+  <noscript><p class="avis-js">Aquesta web necessita JavaScript per mostrar el mapa.</p></noscript>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <script src="vendor/markercluster/leaflet.markercluster.js"></script>
+  <script src="vendor/flatpickr/flatpickr.min.js"></script>
+  <script src="vendor/flatpickr/cat.js"></script>
+  <script src="assets/app.js?v=20261119a"></script>
+</body>
+</html>
