@@ -1,66 +1,66 @@
 {
- "actualitzat": "2026-12-06",
- "total": 3166,
+ "actualitzat": "2026-12-07",
+ "total": 3122,
  "global": {
-  "total": 8451,
-  "noves": 68,
-  "actualitzades": 4025,
-  "retirades": 34,
-  "pes_kb": 413
+  "total": 8550,
+  "noves": 99,
+  "actualitzades": 3957,
+  "retirades": 25,
+  "pes_kb": 418
  },
- "duplicats_eliminats": 202,
+ "duplicats_eliminats": 198,
  "per_tipus": {
-  "Festa major": 7,
-  "Concert": 481,
-  "Espectacle": 537,
-  "Contacontes": 209,
+  "Festa major": 6,
+  "Concert": 488,
+  "Espectacle": 534,
+  "Contacontes": 210,
   "Correbars": 0,
   "Festa alternativa": 1,
-  "Concurs": 23,
-  "Cultura popular": 269,
-  "Festival": 105,
-  "Fira": 141,
-  "Exposició": 263,
-  "Ball": 42,
+  "Concurs": 24,
+  "Cultura popular": 271,
+  "Festival": 106,
+  "Fira": 125,
+  "Exposició": 254,
+  "Ball": 39,
   "Cinema": 85,
   "Tallers": 71,
-  "Visites i sortides": 151,
-  "Xerrades i llibres": 168,
-  "Altres": 613
+  "Visites i sortides": 128,
+  "Xerrades i llibres": 169,
+  "Altres": 611
  },
  "per_provincia": {
-  "Barcelona": 2324,
-  "Girona": 483,
-  "Tarragona": 205,
-  "Lleida": 154
+  "Barcelona": 2315,
+  "Girona": 472,
+  "Tarragona": 193,
+  "Lleida": 142
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
-   "no_cultural": 9,
-   "ok": 1119,
    "massa_llarga": 127,
-   "sense_ubicacio": 13
+   "ok": 1090,
+   "no_cultural": 10,
+   "sense_ubicacio": 14
   },
   {
    "font": "Calendari de fires de Catalunya (Generalitat)",
    "estat": "correcta",
-   "ok": 292,
-   "sense_ubicacio": 32,
+   "ok": 286,
+   "sense_ubicacio": 30,
    "fora_de_dates": 24,
    "no_cultural": 1
   },
   {
    "font": "Diputació de Barcelona · Teatres i auditoris",
    "estat": "correcta",
-   "ok": 383
+   "ok": 388
   },
   {
    "font": "Diputació de Barcelona · Turisme",
    "estat": "correcta",
-   "sense_tipus": 141,
-   "ok": 124,
+   "sense_tipus": 132,
+   "ok": 114,
    "massa_llarga": 10,
    "no_cultural": 2
   },
@@ -69,7 +69,7 @@
    "estat": "correcta",
    "sense_tipus": 494,
    "no_cultural": 247,
-   "ok": 548,
+   "ok": 547,
    "fora_de_dates": 2,
    "sense_ubicacio": 3,
    "massa_llarga": 3
@@ -77,67 +77,68 @@
   {
    "font": "Diputació de Barcelona · Museus",
    "estat": "correcta",
-   "ok": 26,
-   "sense_tipus": 12,
+   "ok": 19,
+   "sense_tipus": 9,
    "massa_llarga": 5
   },
   {
    "font": "Diputació de Barcelona · Parcs naturals",
    "estat": "correcta",
-   "sense_tipus": 42,
-   "ok": 40,
+   "sense_tipus": 40,
+   "ok": 33,
    "massa_llarga": 3
   },
   {
    "font": "Diputació de Barcelona · Exposicions",
    "estat": "correcta",
-   "ok": 13,
+   "ok": 12,
    "massa_llarga": 1
   },
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
-   "sense_tipus": 484,
-   "ok": 384,
-   "no_cultural": 12,
+   "ok": 387,
+   "sense_tipus": 480,
+   "no_cultural": 13,
    "massa_llarga": 5
   },
   {
    "font": "Ajuntament d'Olot",
    "estat": "correcta",
-   "sense_tipus": 23,
+   "fora_de_dates": 24,
    "ok": 51,
-   "fora_de_dates": 25,
-   "no_cultural": 2
+   "sense_tipus": 25,
+   "no_cultural": 1
   },
   {
    "font": "Ajuntament de Lloret de Mar",
    "estat": "correcta",
    "fora_de_dates": 8,
-   "sense_tipus": 10,
-   "ok": 12
+   "ok": 13,
+   "sense_tipus": 9
   },
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "ok": 15,
-   "no_cultural": 1,
-   "sense_tipus": 1
+   "ok": 13,
+   "sense_tipus": 2,
+   "no_cultural": 1
   },
   {
    "font": "Ajuntament de Sort",
    "estat": "correcta",
+   "no_cultural": 1,
    "sense_tipus": 1,
    "fora_de_dates": 5,
-   "ok": 2
+   "ok": 1
   },
   {
    "font": "Ajuntament d'Amposta",
    "estat": "correcta",
-   "fora_de_dates": 9,
-   "no_cultural": 6,
-   "ok": 39,
-   "sense_tipus": 26
+   "fora_de_dates": 12,
+   "no_cultural": 5,
+   "ok": 38,
+   "sense_tipus": 25
   },
   {
    "font": "Ajuntament de Cervera",
@@ -146,17 +147,17 @@
   {
    "font": "Ajuntament de Tarragona",
    "estat": "correcta",
-   "fora_de_dates": 73758,
+   "fora_de_dates": 73764,
    "massa_llarga": 34,
-   "ok": 108,
+   "ok": 102,
    "sense_tipus": 36,
    "no_cultural": 9
   },
   {
    "font": "Ajuntament de Sant Feliu de Llobregat",
    "estat": "correcta",
-   "ok": 188,
-   "sense_tipus": 29,
+   "sense_tipus": 28,
+   "ok": 187,
    "no_cultural": 4
   },
   {
@@ -172,7 +173,7 @@
    "estat": "correcta",
    "sense_tipus": 70,
    "ok": 79,
-   "fora_de_dates": 49,
+   "fora_de_dates": 44,
    "no_cultural": 5,
    "massa_llarga": 3
   },
@@ -186,14 +187,14 @@
   {
    "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
    "estat": "correcta",
-   "ok": 6,
+   "ok": 5,
    "sense_ubicacio": 10
   },
   {
    "font": "SomSardana (Confederació Sardanista de Catalunya)",
    "estat": "correcta",
-   "ok": 99,
-   "sense_ubicacio": 3
+   "ok": 102,
+   "sense_ubicacio": 7
   },
   {
    "font": "Joventuts Musicals de Catalunya",
@@ -204,9 +205,9 @@
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "ok": 1264,
-   "no_cultural": 446,
-   "fora_de_dates": 2156,
+   "no_cultural": 455,
+   "ok": 1261,
+   "fora_de_dates": 2148,
    "massa_llarga": 6
   }
  ]
