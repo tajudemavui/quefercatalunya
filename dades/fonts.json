@@ -2,7 +2,7 @@
 {
 "font": "Agenda Cultural de Catalunya (Generalitat)",
 "web": "https://agenda.cultura.gencat.cat/",
-"activitats": 1830,
+"activitats": 1840,
 "local": false,
 "no_comercial": false
 },
@@ -30,7 +30,7 @@
 {
 "font": "Ajuntament d'Amposta",
 "web": "https://amposta.cat/",
-"activitats": 52,
+"activitats": 53,
 "local": true,
 "no_comercial": false
 },
@@ -149,7 +149,7 @@
 {
 "font": "Ajuntament d'Òrrius",
 "web": "https://www.orrius.cat/",
-"activitats": 15,
+"activitats": 16,
 "local": true,
 "no_comercial": false
 },
@@ -338,7 +338,7 @@
 {
 "font": "Ajuntament de Castellví de Rosanes",
 "web": "https://www.castellviderosanes.cat/",
-"activitats": 28,
+"activitats": 29,
 "local": true,
 "no_comercial": false
 },
@@ -352,7 +352,7 @@
 {
 "font": "Ajuntament de Cerdanyola del Vallès",
 "web": "http://www.cerdanyola.cat",
-"activitats": 55,
+"activitats": 57,
 "local": true,
 "no_comercial": false
 },
@@ -583,7 +583,7 @@
 {
 "font": "Ajuntament de la Pobla de Lillet",
 "web": "https://www.poblalillet.cat/",
-"activitats": 24,
+"activitats": 26,
 "local": true,
 "no_comercial": false
 },
@@ -709,7 +709,7 @@
 {
 "font": "Ajuntament de Mataró",
 "web": "https://www.mataro.cat/",
-"activitats": 58,
+"activitats": 61,
 "local": true,
 "no_comercial": false
 },
@@ -737,7 +737,7 @@
 {
 "font": "Ajuntament de Montcada i Reixac",
 "web": "https://www.montcada.cat/",
-"activitats": 38,
+"activitats": 39,
 "local": true,
 "no_comercial": false
 },
@@ -926,7 +926,7 @@
 {
 "font": "Ajuntament de Sant Boi de Llobregat",
 "web": "https://www.santboi.cat/",
-"activitats": 12,
+"activitats": 15,
 "local": true,
 "no_comercial": false
 },
@@ -1185,7 +1185,7 @@
 {
 "font": "Ajuntament de Santa Perpètua de Mogoda",
 "web": "https://www.staperpetua.cat/",
-"activitats": 25,
+"activitats": 26,
 "local": true,
 "no_comercial": false
 },
@@ -1220,7 +1220,7 @@
 {
 "font": "Ajuntament de Sort",
 "web": "https://sort.cat",
-"activitats": 5,
+"activitats": 6,
 "local": true,
 "no_comercial": false
 },
@@ -1283,7 +1283,7 @@
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 44,
+"activitats": 45,
 "local": true,
 "no_comercial": false
 },
@@ -1367,7 +1367,7 @@
 {
 "font": "Ajuntament de Vilanova del Camí",
 "web": "https://www.vilanovadelcami.cat/",
-"activitats": 44,
+"activitats": 45,
 "local": true,
 "no_comercial": false
 },
@@ -1430,7 +1430,7 @@
 {
 "font": "Calendari de fires de Catalunya (Generalitat)",
 "web": "https://analisi.transparenciacatalunya.cat/d/vm32-przc",
-"activitats": 281,
+"activitats": 283,
 "local": false,
 "no_comercial": false
 },
@@ -1465,7 +1465,7 @@
 {
 "font": "Diputació de Barcelona · Biblioteques",
 "web": "https://dadesobertes.diba.cat/",
-"activitats": 1133,
+"activitats": 1135,
 "local": false,
 "no_comercial": false
 },
@@ -1479,7 +1479,7 @@
 {
 "font": "Diputació de Barcelona · Museus",
 "web": "https://dadesobertes.diba.cat/",
-"activitats": 59,
+"activitats": 71,
 "local": false,
 "no_comercial": false
 },
@@ -1521,7 +1521,7 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 194,
+"activitats": 199,
 "local": false,
 "no_comercial": false
 },
