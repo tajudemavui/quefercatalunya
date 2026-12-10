@@ -1,54 +1,54 @@
 {
- "actualitzat": "2026-12-09",
- "total": 3210,
+ "actualitzat": "2026-12-10",
+ "total": 3321,
  "global": {
-  "total": 8757,
-  "noves": 158,
-  "actualitzades": 3930,
-  "retirades": 5,
-  "pes_kb": 427
+  "total": 8974,
+  "noves": 217,
+  "actualitzades": 3989,
+  "retirades": 11,
+  "pes_kb": 436
  },
- "duplicats_eliminats": 196,
+ "duplicats_eliminats": 205,
  "per_tipus": {
   "Festa major": 3,
-  "Concert": 538,
-  "Espectacle": 551,
-  "Contacontes": 213,
+  "Concert": 575,
+  "Espectacle": 572,
+  "Contacontes": 208,
   "Correbars": 0,
   "Festa alternativa": 1,
   "Concurs": 25,
-  "Cultura popular": 280,
+  "Cultura popular": 293,
   "Festival": 79,
-  "Fira": 110,
-  "Exposició": 256,
-  "Ball": 40,
-  "Cinema": 87,
-  "Tallers": 75,
-  "Visites i sortides": 128,
-  "Xerrades i llibres": 173,
-  "Altres": 651
+  "Fira": 125,
+  "Exposició": 263,
+  "Ball": 43,
+  "Cinema": 90,
+  "Tallers": 74,
+  "Visites i sortides": 123,
+  "Xerrades i llibres": 169,
+  "Altres": 678
  },
  "per_provincia": {
-  "Barcelona": 2412,
-  "Girona": 450,
-  "Tarragona": 197,
-  "Lleida": 151
+  "Barcelona": 2490,
+  "Girona": 464,
+  "Tarragona": 199,
+  "Lleida": 168
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
-   "massa_llarga": 129,
-   "ok": 1088,
+   "massa_llarga": 130,
+   "ok": 1130,
    "no_cultural": 10,
-   "sense_ubicacio": 13
+   "sense_ubicacio": 12
   },
   {
    "font": "Calendari de fires de Catalunya (Generalitat)",
    "estat": "correcta",
-   "ok": 280,
-   "sense_ubicacio": 30,
-   "fora_de_dates": 21,
+   "ok": 283,
+   "sense_ubicacio": 31,
+   "fora_de_dates": 17,
    "no_cultural": 1
   },
   {
@@ -59,7 +59,7 @@
   {
    "font": "Diputació de Barcelona · Turisme",
    "estat": "correcta",
-   "sense_tipus": 128,
+   "sense_tipus": 127,
    "ok": 106,
    "massa_llarga": 10,
    "no_cultural": 2
@@ -67,11 +67,11 @@
   {
    "font": "Diputació de Barcelona · Biblioteques",
    "estat": "correcta",
-   "sense_tipus": 491,
-   "no_cultural": 251,
-   "ok": 545,
+   "sense_tipus": 463,
+   "no_cultural": 247,
+   "ok": 532,
    "fora_de_dates": 2,
-   "sense_ubicacio": 3,
+   "sense_ubicacio": 1,
    "massa_llarga": 3
   },
   {
@@ -84,7 +84,7 @@
   {
    "font": "Diputació de Barcelona · Parcs naturals",
    "estat": "correcta",
-   "sense_tipus": 37,
+   "sense_tipus": 43,
    "ok": 32,
    "massa_llarga": 3
   },
@@ -97,9 +97,9 @@
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
-   "sense_tipus": 483,
-   "ok": 382,
-   "no_cultural": 13,
+   "sense_tipus": 496,
+   "ok": 405,
+   "no_cultural": 15,
    "massa_llarga": 5
   },
   {
@@ -114,21 +114,21 @@
    "font": "Ajuntament de Lloret de Mar",
    "estat": "correcta",
    "fora_de_dates": 8,
-   "ok": 12,
-   "sense_tipus": 10
+   "sense_tipus": 10,
+   "ok": 12
   },
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "ok": 12,
-   "sense_tipus": 3,
+   "ok": 11,
+   "sense_tipus": 4,
    "no_cultural": 1
   },
   {
    "font": "Ajuntament de Sort",
    "estat": "correcta",
    "sense_tipus": 2,
-   "ok": 1,
+   "ok": 2,
    "no_cultural": 1,
    "fora_de_dates": 5
   },
@@ -136,9 +136,9 @@
    "font": "Ajuntament d'Amposta",
    "estat": "correcta",
    "fora_de_dates": 6,
-   "no_cultural": 4,
    "ok": 40,
-   "sense_tipus": 30
+   "sense_tipus": 31,
+   "no_cultural": 3
   },
   {
    "font": "Ajuntament de Cervera",
@@ -156,8 +156,8 @@
   {
    "font": "Ajuntament de Sant Feliu de Llobregat",
    "estat": "correcta",
-   "ok": 185,
-   "sense_tipus": 26,
+   "ok": 183,
+   "sense_tipus": 23,
    "no_cultural": 4
   },
   {
@@ -173,7 +173,7 @@
    "estat": "correcta",
    "sense_tipus": 70,
    "ok": 79,
-   "fora_de_dates": 42,
+   "fora_de_dates": 2,
    "no_cultural": 5,
    "massa_llarga": 3
   },
@@ -181,8 +181,8 @@
    "font": "Consell Comarcal del Pla d'Urgell",
    "estat": "correcta",
    "ok": 4,
-   "fora_de_dates": 11,
-   "sense_tipus": 2
+   "fora_de_dates": 12,
+   "sense_tipus": 1
   },
   {
    "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
@@ -193,8 +193,8 @@
   {
    "font": "SomSardana (Confederació Sardanista de Catalunya)",
    "estat": "correcta",
-   "ok": 105,
-   "sense_ubicacio": 7
+   "ok": 111,
+   "sense_ubicacio": 8
   },
   {
    "font": "Joventuts Musicals de Catalunya",
@@ -205,9 +205,9 @@
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "no_cultural": 455,
-   "ok": 1290,
-   "fora_de_dates": 2162,
+   "ok": 1347,
+   "fora_de_dates": 2148,
+   "no_cultural": 437,
    "massa_llarga": 6
   }
  ]

@@ -2,7 +2,7 @@
 {
 "font": "Agenda Cultural de Catalunya (Generalitat)",
 "web": "https://agenda.cultura.gencat.cat/",
-"activitats": 1875,
+"activitats": 1917,
 "local": false,
 "no_comercial": false
 },
@@ -30,7 +30,7 @@
 {
 "font": "Ajuntament d'Amposta",
 "web": "https://amposta.cat/",
-"activitats": 57,
+"activitats": 58,
 "local": true,
 "no_comercial": false
 },
@@ -44,14 +44,14 @@
 {
 "font": "Ajuntament d'Arenys de Munt",
 "web": "https://www.arenysdemunt.cat/",
-"activitats": 1,
+"activitats": 2,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament d'Artés",
 "web": "https://www.artes.cat/",
-"activitats": 27,
+"activitats": 28,
 "local": true,
 "no_comercial": false
 },
@@ -114,7 +114,7 @@
 {
 "font": "Ajuntament d'Olivella",
 "web": "https://www.olivella.cat/",
-"activitats": 18,
+"activitats": 19,
 "local": true,
 "no_comercial": false
 },
@@ -149,7 +149,7 @@
 {
 "font": "Ajuntament d'Òrrius",
 "web": "https://www.orrius.cat/",
-"activitats": 18,
+"activitats": 19,
 "local": true,
 "no_comercial": false
 },
@@ -177,7 +177,7 @@
 {
 "font": "Ajuntament de Barberà del Vallès",
 "web": "https://www.bdv.cat/",
-"activitats": 25,
+"activitats": 28,
 "local": true,
 "no_comercial": false
 },
@@ -205,7 +205,7 @@
 {
 "font": "Ajuntament de Bellvís",
 "web": "https://bellvis.cat/",
-"activitats": 2,
+"activitats": 3,
 "local": true,
 "no_comercial": false
 },
@@ -261,7 +261,7 @@
 {
 "font": "Ajuntament de Cànoves i Samalús",
 "web": "https://www.canovesisamalus.cat/",
-"activitats": 20,
+"activitats": 21,
 "local": true,
 "no_comercial": false
 },
@@ -275,7 +275,7 @@
 {
 "font": "Ajuntament de Cardedeu",
 "web": "https://www.cardedeu.cat/",
-"activitats": 63,
+"activitats": 64,
 "local": true,
 "no_comercial": false
 },
@@ -296,14 +296,14 @@
 {
 "font": "Ajuntament de Castellcir",
 "web": "https://www.castellcir.cat/",
-"activitats": 12,
+"activitats": 14,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Castellet i la Gornal",
 "web": "https://www.castelletilagornal.cat",
-"activitats": 18,
+"activitats": 19,
 "local": true,
 "no_comercial": false
 },
@@ -317,7 +317,7 @@
 {
 "font": "Ajuntament de Castelló d'Empúries",
 "web": "https://www.castello.cat/",
-"activitats": 19,
+"activitats": 23,
 "local": true,
 "no_comercial": false
 },
@@ -331,7 +331,7 @@
 {
 "font": "Ajuntament de Castellterçol",
 "web": "https://www.castelltersol.cat/",
-"activitats": 10,
+"activitats": 12,
 "local": true,
 "no_comercial": false
 },
@@ -352,7 +352,7 @@
 {
 "font": "Ajuntament de Cerdanyola del Vallès",
 "web": "http://www.cerdanyola.cat",
-"activitats": 62,
+"activitats": 63,
 "local": true,
 "no_comercial": false
 },
@@ -380,14 +380,14 @@
 {
 "font": "Ajuntament de Collsuspina",
 "web": "https://www.collsuspina.cat/",
-"activitats": 2,
+"activitats": 4,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Constantí",
 "web": "https://web.constanti.cat/",
-"activitats": 27,
+"activitats": 28,
 "local": true,
 "no_comercial": false
 },
@@ -408,21 +408,21 @@
 {
 "font": "Ajuntament de Cubelles",
 "web": "https://www.cubelles.cat/",
-"activitats": 37,
+"activitats": 39,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Dosrius",
 "web": "https://www.dosrius.cat/",
-"activitats": 13,
+"activitats": 14,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Figaró-Montmany",
 "web": "https://www.figaro-montmany.cat/",
-"activitats": 4,
+"activitats": 8,
 "local": true,
 "no_comercial": false
 },
@@ -436,7 +436,7 @@
 {
 "font": "Ajuntament de Fogars de la Selva",
 "web": "https://www.fogarsdelaselva.cat/",
-"activitats": 4,
+"activitats": 5,
 "local": true,
 "no_comercial": false
 },
@@ -513,7 +513,7 @@
 {
 "font": "Ajuntament de Girona",
 "web": "https://web.girona.cat/",
-"activitats": 543,
+"activitats": 575,
 "local": true,
 "no_comercial": false
 },
@@ -534,7 +534,7 @@
 {
 "font": "Ajuntament de l'Ametlla del Vallès",
 "web": "https://www.ametlla.cat/",
-"activitats": 30,
+"activitats": 31,
 "local": true,
 "no_comercial": false
 },
@@ -569,14 +569,14 @@
 {
 "font": "Ajuntament de la Llagosta",
 "web": "https://www.llagosta.cat/",
-"activitats": 22,
+"activitats": 23,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de la Pobla de Claramunt",
 "web": "https://www.lapobladeclaramunt.cat/",
-"activitats": 12,
+"activitats": 13,
 "local": true,
 "no_comercial": false
 },
@@ -639,7 +639,7 @@
 {
 "font": "Ajuntament de Lliçà de Vall",
 "web": "https://www.llissadevall.cat/",
-"activitats": 13,
+"activitats": 20,
 "local": true,
 "no_comercial": false
 },
@@ -667,7 +667,7 @@
 {
 "font": "Ajuntament de Malgrat de Mar",
 "web": "https://www.ajmalgrat.cat/",
-"activitats": 20,
+"activitats": 21,
 "local": true,
 "no_comercial": false
 },
@@ -688,7 +688,7 @@
 {
 "font": "Ajuntament de Manresa",
 "web": "https://web.manresa.cat/web",
-"activitats": 31,
+"activitats": 35,
 "local": true,
 "no_comercial": false
 },
@@ -709,7 +709,7 @@
 {
 "font": "Ajuntament de Mataró",
 "web": "https://www.mataro.cat/",
-"activitats": 63,
+"activitats": 66,
 "local": true,
 "no_comercial": false
 },
@@ -737,7 +737,7 @@
 {
 "font": "Ajuntament de Montcada i Reixac",
 "web": "https://www.montcada.cat/",
-"activitats": 39,
+"activitats": 42,
 "local": true,
 "no_comercial": false
 },
@@ -793,7 +793,7 @@
 {
 "font": "Ajuntament de Pacs del Penedès",
 "web": "https://www.pacsdelpenedes.cat/",
-"activitats": 17,
+"activitats": 19,
 "local": true,
 "no_comercial": false
 },
@@ -821,7 +821,7 @@
 {
 "font": "Ajuntament de Perafita",
 "web": "https://www.perafita.cat/",
-"activitats": 4,
+"activitats": 5,
 "local": true,
 "no_comercial": false
 },
@@ -835,7 +835,7 @@
 {
 "font": "Ajuntament de Polinyà",
 "web": "https://www.polinya.cat/",
-"activitats": 35,
+"activitats": 37,
 "local": true,
 "no_comercial": false
 },
@@ -905,7 +905,7 @@
 {
 "font": "Ajuntament de Sant Andreu de la Barca",
 "web": "https://www.sabarca.cat/",
-"activitats": 15,
+"activitats": 16,
 "local": true,
 "no_comercial": false
 },
@@ -919,14 +919,14 @@
 {
 "font": "Ajuntament de Sant Bartomeu del Grau",
 "web": "https://www.sbg.cat/",
-"activitats": 4,
+"activitats": 5,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Sant Boi de Llobregat",
 "web": "https://www.santboi.cat/",
-"activitats": 16,
+"activitats": 19,
 "local": true,
 "no_comercial": false
 },
@@ -954,35 +954,35 @@
 {
 "font": "Ajuntament de Sant Esteve de Palautordera",
 "web": "https://www.santestevedepalautordera.cat/",
-"activitats": 6,
+"activitats": 12,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Sant Esteve Sesrovires",
 "web": "https://www.sesrovires.cat/",
-"activitats": 27,
+"activitats": 34,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Sant Feliu de Codines",
 "web": "https://www.santfeliudecodines.cat",
-"activitats": 35,
+"activitats": 37,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Sant Feliu de Llobregat",
 "web": "https://dadesobertes.seu-e.cat/dataset/sant-feliu-de-llobregat-llistat-d-esdeveniments-diaris",
-"activitats": 33,
+"activitats": 34,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Sant Feliu Sasserra",
 "web": "https://www.santfeliusasserra.cat/",
-"activitats": 6,
+"activitats": 14,
 "local": true,
 "no_comercial": false
 },
@@ -996,7 +996,7 @@
 {
 "font": "Ajuntament de Sant Hipòlit de Voltregà",
 "web": "https://www.santhipolitdevoltrega.cat/",
-"activitats": 13,
+"activitats": 14,
 "local": true,
 "no_comercial": false
 },
@@ -1010,7 +1010,7 @@
 {
 "font": "Ajuntament de Sant Julià de Vilatorta",
 "web": "https://www.vilatorta.cat/",
-"activitats": 27,
+"activitats": 29,
 "local": true,
 "no_comercial": false
 },
@@ -1038,7 +1038,7 @@
 {
 "font": "Ajuntament de Sant Martí Sarroca",
 "web": "https://www.santmartisarroca.cat/",
-"activitats": 21,
+"activitats": 23,
 "local": true,
 "no_comercial": false
 },
@@ -1052,7 +1052,7 @@
 {
 "font": "Ajuntament de Sant Pere de Riudebitlles",
 "web": "https://www.santperederiudebitlles.cat/",
-"activitats": 35,
+"activitats": 36,
 "local": true,
 "no_comercial": false
 },
@@ -1080,7 +1080,7 @@
 {
 "font": "Ajuntament de Sant Quirze del Vallès",
 "web": "https://www.santquirzevalles.cat/",
-"activitats": 60,
+"activitats": 62,
 "local": true,
 "no_comercial": false
 },
@@ -1129,7 +1129,7 @@
 {
 "font": "Ajuntament de Santa Coloma de Cervelló",
 "web": "https://www.santacolomadecervello.cat/",
-"activitats": 31,
+"activitats": 32,
 "local": true,
 "no_comercial": false
 },
@@ -1178,21 +1178,21 @@
 {
 "font": "Ajuntament de Santa Maria de Palautordera",
 "web": "https://www.smpalautordera.cat/",
-"activitats": 36,
+"activitats": 39,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Santa Perpètua de Mogoda",
 "web": "https://www.staperpetua.cat/",
-"activitats": 26,
+"activitats": 28,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Santpedor",
 "web": "https://www.santpedor.cat/",
-"activitats": 47,
+"activitats": 49,
 "local": true,
 "no_comercial": false
 },
@@ -1206,7 +1206,7 @@
 {
 "font": "Ajuntament de Solsona",
 "web": "http://www.ajsolsona.cat",
-"activitats": 37,
+"activitats": 40,
 "local": true,
 "no_comercial": false
 },
@@ -1220,14 +1220,14 @@
 {
 "font": "Ajuntament de Sort",
 "web": "https://sort.cat",
-"activitats": 6,
+"activitats": 7,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Taradell",
 "web": "https://www.taradell.cat/",
-"activitats": 11,
+"activitats": 12,
 "local": true,
 "no_comercial": false
 },
@@ -1241,7 +1241,7 @@
 {
 "font": "Ajuntament de Tàrrega",
 "web": "https://www.tarrega.cat/",
-"activitats": 46,
+"activitats": 47,
 "local": true,
 "no_comercial": false
 },
@@ -1276,14 +1276,14 @@
 {
 "font": "Ajuntament de Torrelles de Llobregat",
 "web": "https://www.torrelles.cat/",
-"activitats": 6,
+"activitats": 12,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 45,
+"activitats": 46,
 "local": true,
 "no_comercial": false
 },
@@ -1297,7 +1297,7 @@
 {
 "font": "Ajuntament de Vacarisses",
 "web": "https://www.vacarisses.cat/",
-"activitats": 40,
+"activitats": 41,
 "local": true,
 "no_comercial": false
 },
@@ -1325,7 +1325,7 @@
 {
 "font": "Ajuntament de Vandellòs i l'Hospitalet de l'Infant",
 "web": "https://www.vandellos-hospitalet.cat/",
-"activitats": 35,
+"activitats": 36,
 "local": true,
 "no_comercial": false
 },
@@ -1346,7 +1346,7 @@
 {
 "font": "Ajuntament de Viladecavalls",
 "web": "https://www.viladecavalls.cat/",
-"activitats": 30,
+"activitats": 31,
 "local": true,
 "no_comercial": false
 },
@@ -1367,7 +1367,7 @@
 {
 "font": "Ajuntament de Vilanova del Camí",
 "web": "https://www.vilanovadelcami.cat/",
-"activitats": 46,
+"activitats": 48,
 "local": true,
 "no_comercial": false
 },
@@ -1381,7 +1381,7 @@
 {
 "font": "Ajuntament de Vilanova i la Geltrú",
 "web": "https://www.vilanova.cat/",
-"activitats": 3,
+"activitats": 4,
 "local": true,
 "no_comercial": false
 },
@@ -1395,7 +1395,7 @@
 {
 "font": "Ajuntament del Bruc",
 "web": "https://www.bruc.cat/",
-"activitats": 34,
+"activitats": 35,
 "local": true,
 "no_comercial": false
 },
@@ -1423,7 +1423,7 @@
 {
 "font": "Ajuntament del Prat de Llobregat",
 "web": "https://www.elprat.cat/",
-"activitats": 13,
+"activitats": 15,
 "local": true,
 "no_comercial": false
 },
@@ -1465,7 +1465,7 @@
 {
 "font": "Diputació de Barcelona · Biblioteques",
 "web": "https://dadesobertes.diba.cat/",
-"activitats": 1135,
+"activitats": 1147,
 "local": false,
 "no_comercial": false
 },
@@ -1521,7 +1521,7 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 204,
+"activitats": 210,
 "local": false,
 "no_comercial": false
 },
