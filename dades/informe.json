@@ -1,46 +1,46 @@
 {
- "actualitzat": "2026-12-12",
- "total": 3191,
+ "actualitzat": "2026-12-13",
+ "total": 2933,
  "global": {
-  "total": 9226,
-  "noves": 89,
-  "actualitzades": 3059,
-  "retirades": 6,
-  "pes_kb": 448
+  "total": 9352,
+  "noves": 126,
+  "actualitzades": 2823,
+  "retirades": 13,
+  "pes_kb": 454
  },
- "duplicats_eliminats": 199,
+ "duplicats_eliminats": 168,
  "per_tipus": {
-  "Festa major": 2,
-  "Concert": 565,
-  "Espectacle": 558,
-  "Contacontes": 182,
+  "Festa major": 1,
+  "Concert": 523,
+  "Espectacle": 498,
+  "Contacontes": 159,
   "Correbars": 0,
   "Festa alternativa": 1,
-  "Concurs": 27,
-  "Cultura popular": 301,
-  "Festival": 75,
-  "Fira": 129,
-  "Exposició": 231,
-  "Ball": 45,
-  "Cinema": 83,
-  "Tallers": 70,
-  "Visites i sortides": 126,
-  "Xerrades i llibres": 132,
-  "Altres": 664
+  "Concurs": 26,
+  "Cultura popular": 288,
+  "Festival": 61,
+  "Fira": 108,
+  "Exposició": 224,
+  "Ball": 40,
+  "Cinema": 70,
+  "Tallers": 65,
+  "Visites i sortides": 111,
+  "Xerrades i llibres": 129,
+  "Altres": 629
  },
  "per_provincia": {
-  "Barcelona": 2378,
-  "Girona": 446,
-  "Tarragona": 202,
-  "Lleida": 165
+  "Barcelona": 2194,
+  "Girona": 406,
+  "Tarragona": 177,
+  "Lleida": 156
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
    "no_cultural": 9,
-   "ok": 1102,
-   "massa_llarga": 130,
+   "ok": 1033,
+   "massa_llarga": 129,
    "sense_ubicacio": 10
   },
   {
@@ -48,7 +48,7 @@
    "estat": "correcta",
    "ok": 293,
    "sense_ubicacio": 32,
-   "fora_de_dates": 6,
+   "fora_de_dates": 5,
    "no_cultural": 1
   },
   {
@@ -78,16 +78,16 @@
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
-   "ok": 396,
-   "sense_tipus": 520,
-   "no_cultural": 15,
+   "sense_tipus": 503,
+   "ok": 375,
+   "no_cultural": 14,
    "massa_llarga": 6
   },
   {
    "font": "Ajuntament d'Olot",
    "estat": "correcta",
-   "sense_tipus": 22,
-   "ok": 46,
+   "sense_tipus": 19,
+   "ok": 43,
    "no_cultural": 1,
    "fora_de_dates": 23
   },
@@ -95,30 +95,30 @@
    "font": "Ajuntament de Lloret de Mar",
    "estat": "correcta",
    "fora_de_dates": 8,
-   "sense_tipus": 13,
-   "ok": 9
+   "sense_tipus": 16,
+   "ok": 6
   },
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "ok": 13,
    "sense_tipus": 2,
+   "ok": 9,
    "no_cultural": 1
   },
   {
    "font": "Ajuntament de Sort",
    "estat": "correcta",
-   "ok": 3,
+   "ok": 2,
    "sense_tipus": 1,
-   "fora_de_dates": 6
+   "fora_de_dates": 7
   },
   {
    "font": "Ajuntament d'Amposta",
    "estat": "correcta",
-   "fora_de_dates": 7,
-   "no_cultural": 40,
-   "ok": 18,
-   "sense_tipus": 15
+   "fora_de_dates": 51,
+   "no_cultural": 12,
+   "ok": 9,
+   "sense_tipus": 8
   },
   {
    "font": "Ajuntament de Cervera",
@@ -127,9 +127,9 @@
   {
    "font": "Ajuntament de Tarragona",
    "estat": "correcta",
-   "fora_de_dates": 73764,
+   "fora_de_dates": 73767,
    "massa_llarga": 34,
-   "ok": 102,
+   "ok": 99,
    "sense_tipus": 36,
    "no_cultural": 9
   },
@@ -152,10 +152,10 @@
   {
    "font": "Ajuntament de Castellar del Vallès",
    "estat": "correcta",
-   "sense_tipus": 70,
-   "ok": 79,
+   "sense_tipus": 60,
+   "ok": 73,
    "fora_de_dates": 1,
-   "no_cultural": 5,
+   "no_cultural": 4,
    "massa_llarga": 3
   },
   {
@@ -168,28 +168,28 @@
   {
    "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
    "estat": "correcta",
-   "ok": 3,
+   "ok": 2,
    "sense_ubicacio": 10
   },
   {
    "font": "SomSardana (Confederació Sardanista de Catalunya)",
    "estat": "correcta",
-   "ok": 124,
+   "ok": 114,
    "sense_ubicacio": 8
   },
   {
    "font": "Joventuts Musicals de Catalunya",
    "estat": "correcta",
-   "fora_de_dates": 19,
-   "ok": 40
+   "fora_de_dates": 21,
+   "ok": 38
   },
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "ok": 1334,
-   "fora_de_dates": 2164,
-   "no_cultural": 409,
-   "massa_llarga": 6
+   "ok": 1259,
+   "fora_de_dates": 2198,
+   "no_cultural": 410,
+   "massa_llarga": 5
   }
  ]
 }
