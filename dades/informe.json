@@ -1,45 +1,45 @@
 {
  "actualitzat": "2026-12-16",
- "total": 2806,
+ "total": 2908,
  "global": {
-  "total": 9880,
-  "noves": 258,
-  "actualitzades": 3441,
-  "retirades": 9,
-  "pes_kb": 476
+  "total": 10006,
+  "noves": 126,
+  "actualitzades": 3654,
+  "retirades": 7,
+  "pes_kb": 481
  },
- "duplicats_eliminats": 159,
+ "duplicats_eliminats": 174,
  "per_tipus": {
   "Festa major": 2,
-  "Concert": 536,
-  "Espectacle": 494,
-  "Contacontes": 136,
+  "Concert": 557,
+  "Espectacle": 514,
+  "Contacontes": 137,
   "Correbars": 0,
   "Festa alternativa": 1,
-  "Concurs": 21,
-  "Cultura popular": 290,
-  "Festival": 52,
-  "Fira": 58,
-  "Exposició": 214,
+  "Concurs": 22,
+  "Cultura popular": 297,
+  "Festival": 53,
+  "Fira": 59,
+  "Exposició": 217,
   "Ball": 35,
   "Cinema": 74,
   "Tallers": 55,
-  "Visites i sortides": 100,
-  "Xerrades i llibres": 112,
-  "Altres": 626
+  "Visites i sortides": 101,
+  "Xerrades i llibres": 114,
+  "Altres": 670
  },
  "per_provincia": {
-  "Barcelona": 2064,
-  "Girona": 440,
-  "Tarragona": 161,
-  "Lleida": 141
+  "Barcelona": 2124,
+  "Girona": 456,
+  "Tarragona": 183,
+  "Lleida": 145
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
-   "massa_llarga": 128,
-   "ok": 1028,
+   "massa_llarga": 129,
+   "ok": 1071,
    "no_cultural": 9,
    "sense_ubicacio": 9
   },
@@ -97,31 +97,31 @@
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
-   "sense_tipus": 502,
-   "no_cultural": 15,
-   "ok": 376,
+   "sense_tipus": 522,
+   "no_cultural": 16,
+   "ok": 386,
    "massa_llarga": 6
   },
   {
    "font": "Ajuntament d'Olot",
    "estat": "correcta",
-   "ok": 148,
+   "ok": 152,
    "fora_de_dates": 23,
-   "sense_tipus": 37,
+   "sense_tipus": 40,
    "no_cultural": 7
   },
   {
    "font": "Ajuntament de Lloret de Mar",
    "estat": "correcta",
-   "fora_de_dates": 9,
-   "sense_tipus": 10,
+   "fora_de_dates": 8,
+   "sense_tipus": 11,
    "ok": 11
   },
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "ok": 13,
-   "sense_tipus": 2,
+   "ok": 11,
+   "sense_tipus": 3,
    "no_cultural": 1
   },
   {
@@ -134,10 +134,10 @@
   {
    "font": "Ajuntament d'Amposta",
    "estat": "correcta",
-   "fora_de_dates": 37,
+   "fora_de_dates": 1,
    "no_cultural": 2,
-   "ok": 22,
-   "sense_tipus": 19
+   "ok": 35,
+   "sense_tipus": 42
   },
   {
    "font": "Ajuntament de Cervera",
@@ -158,8 +158,8 @@
   {
    "font": "Ajuntament de Sant Feliu de Llobregat",
    "estat": "correcta",
-   "no_cultural": 18,
-   "ok": 180,
+   "ok": 178,
+   "no_cultural": 17,
    "sense_tipus": 21,
    "fora_de_dates": 1
   },
@@ -208,9 +208,9 @@
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "ok": 1256,
-   "fora_de_dates": 2167,
-   "no_cultural": 410,
+   "ok": 1283,
+   "fora_de_dates": 2170,
+   "no_cultural": 440,
    "massa_llarga": 5
   }
  ]
