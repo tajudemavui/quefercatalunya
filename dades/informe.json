@@ -1,46 +1,46 @@
 {
- "actualitzat": "2026-12-21",
- "total": 2402,
+ "actualitzat": "2026-12-22",
+ "total": 2429,
  "global": {
-  "total": 11313,
-  "noves": 130,
-  "actualitzades": 3661,
-  "retirades": 21,
-  "pes_kb": 531
+  "total": 11450,
+  "noves": 137,
+  "actualitzades": 3701,
+  "retirades": 7,
+  "pes_kb": 536
  },
- "duplicats_eliminats": 130,
+ "duplicats_eliminats": 133,
  "per_tipus": {
   "Festa major": 2,
   "Concert": 371,
-  "Espectacle": 483,
+  "Espectacle": 493,
   "Contacontes": 128,
   "Correbars": 0,
   "Festa alternativa": 0,
   "Concurs": 13,
-  "Cultura popular": 290,
-  "Festival": 39,
-  "Fira": 34,
-  "Exposició": 199,
+  "Cultura popular": 304,
+  "Festival": 37,
+  "Fira": 35,
+  "Exposició": 205,
   "Ball": 31,
-  "Cinema": 58,
-  "Tallers": 48,
-  "Visites i sortides": 70,
-  "Xerrades i llibres": 90,
-  "Altres": 546
+  "Cinema": 53,
+  "Tallers": 45,
+  "Visites i sortides": 71,
+  "Xerrades i llibres": 91,
+  "Altres": 550
  },
  "per_provincia": {
-  "Barcelona": 1772,
+  "Barcelona": 1806,
   "Girona": 381,
-  "Tarragona": 145,
-  "Lleida": 104
+  "Tarragona": 140,
+  "Lleida": 102
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
-   "no_cultural": 8,
-   "ok": 957,
    "massa_llarga": 129,
+   "ok": 970,
+   "no_cultural": 8,
    "sense_ubicacio": 6
   },
   {
@@ -53,22 +53,22 @@
   {
    "font": "Diputació de Barcelona · Teatres i auditoris",
    "estat": "correcta",
-   "ok": 828
+   "ok": 833
   },
   {
    "font": "Diputació de Barcelona · Turisme",
    "estat": "correcta",
-   "sense_tipus": 99,
-   "ok": 82,
+   "sense_tipus": 101,
+   "ok": 91,
    "massa_llarga": 8,
    "no_cultural": 2
   },
   {
    "font": "Diputació de Barcelona · Biblioteques",
    "estat": "correcta",
-   "sense_tipus": 321,
-   "no_cultural": 208,
-   "ok": 337,
+   "sense_tipus": 315,
+   "no_cultural": 201,
+   "ok": 338,
    "massa_llarga": 3
   },
   {
@@ -81,43 +81,43 @@
   {
    "font": "Diputació de Barcelona · Parcs naturals",
    "estat": "correcta",
-   "sense_tipus": 45,
-   "ok": 37,
+   "sense_tipus": 50,
+   "ok": 38,
    "sense_ubicacio": 1,
    "massa_llarga": 3
   },
   {
    "font": "Diputació de Barcelona · Exposicions",
    "estat": "correcta",
-   "ok": 5
+   "ok": 4
   },
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
    "sense_tipus": 493,
-   "ok": 342,
-   "no_cultural": 14,
+   "ok": 339,
+   "no_cultural": 13,
    "massa_llarga": 7
   },
   {
    "font": "Ajuntament d'Olot",
    "estat": "correcta",
-   "ok": 148,
-   "sense_tipus": 34,
-   "fora_de_dates": 22,
+   "sense_tipus": 33,
+   "fora_de_dates": 25,
+   "ok": 145,
    "no_cultural": 7
   },
   {
    "font": "Ajuntament de Lloret de Mar",
    "estat": "correcta",
-   "fora_de_dates": 6,
-   "sense_tipus": 13,
-   "ok": 11
+   "fora_de_dates": 4,
+   "sense_tipus": 12,
+   "ok": 14
   },
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "sense_tipus": 3,
+   "sense_tipus": 4,
    "ok": 8,
    "no_cultural": 1
   },
@@ -130,16 +130,13 @@
   {
    "font": "Ajuntament d'Amposta",
    "estat": "correcta",
-   "fora_de_dates": 65,
-   "sense_tipus": 9,
-   "ok": 6
+   "fora_de_dates": 30,
+   "sense_tipus": 34,
+   "ok": 16
   },
   {
    "font": "Ajuntament de Cervera",
-   "estat": "correcta",
-   "fora_de_dates": 15,
-   "sense_tipus": 17,
-   "ok": 5
+   "estat": "correcta"
   },
   {
    "font": "Ajuntament de Tarragona",
@@ -153,9 +150,9 @@
   {
    "font": "Ajuntament de Sant Feliu de Llobregat",
    "estat": "correcta",
-   "ok": 169,
-   "no_cultural": 16,
-   "sense_tipus": 19,
+   "ok": 167,
+   "sense_tipus": 17,
+   "no_cultural": 15,
    "fora_de_dates": 1
   },
   {
@@ -170,7 +167,7 @@
    "font": "Ajuntament de Castellar del Vallès",
    "estat": "correcta",
    "sense_tipus": 33,
-   "ok": 49,
+   "ok": 48,
    "fora_de_dates": 1,
    "no_cultural": 1,
    "massa_llarga": 2
@@ -191,7 +188,7 @@
   {
    "font": "SomSardana (Confederació Sardanista de Catalunya)",
    "estat": "correcta",
-   "ok": 83,
+   "ok": 84,
    "sense_ubicacio": 3
   },
   {
@@ -203,9 +200,9 @@
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "ok": 1056,
-   "fora_de_dates": 2171,
-   "no_cultural": 410,
+   "ok": 1072,
+   "fora_de_dates": 2174,
+   "no_cultural": 411,
    "massa_llarga": 5
   }
  ]
