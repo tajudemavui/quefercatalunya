@@ -2,7 +2,7 @@
 {
 "font": "Agenda Cultural de Catalunya (Generalitat)",
 "web": "https://agenda.cultura.gencat.cat/",
-"activitats": 2147,
+"activitats": 2153,
 "local": false,
 "no_comercial": false
 },
@@ -72,7 +72,7 @@
 {
 "font": "Ajuntament d'Esparreguera",
 "web": "https://www.esparreguera.cat/",
-"activitats": 37,
+"activitats": 38,
 "local": true,
 "no_comercial": false
 },
@@ -86,7 +86,7 @@
 {
 "font": "Ajuntament d'Horta de Sant Joan",
 "web": "http://hortadesantjoan.cat/",
-"activitats": 5,
+"activitats": 6,
 "local": true,
 "no_comercial": false
 },
@@ -359,7 +359,7 @@
 {
 "font": "Ajuntament de Cerdanyola del Vallès",
 "web": "http://www.cerdanyola.cat",
-"activitats": 105,
+"activitats": 110,
 "local": true,
 "no_comercial": false
 },
@@ -520,7 +520,7 @@
 {
 "font": "Ajuntament de Girona",
 "web": "https://web.girona.cat/",
-"activitats": 633,
+"activitats": 636,
 "local": true,
 "no_comercial": false
 },
@@ -562,7 +562,7 @@
 {
 "font": "Ajuntament de la Canonja",
 "web": "https://www.lacanonja.cat/",
-"activitats": 25,
+"activitats": 26,
 "local": true,
 "no_comercial": false
 },
@@ -716,14 +716,14 @@
 {
 "font": "Ajuntament de Mataró",
 "web": "https://www.mataro.cat/",
-"activitats": 133,
+"activitats": 137,
 "local": true,
 "no_comercial": false
 },
 {
 "font": "Ajuntament de Mediona",
 "web": "https://mediona.cat/",
-"activitats": 4,
+"activitats": 5,
 "local": true,
 "no_comercial": false
 },
@@ -919,7 +919,7 @@
 {
 "font": "Ajuntament de Sant Andreu de la Barca",
 "web": "https://www.sabarca.cat/",
-"activitats": 33,
+"activitats": 34,
 "local": true,
 "no_comercial": false
 },
@@ -940,7 +940,7 @@
 {
 "font": "Ajuntament de Sant Boi de Llobregat",
 "web": "https://www.santboi.cat/",
-"activitats": 55,
+"activitats": 57,
 "local": true,
 "no_comercial": false
 },
@@ -1022,6 +1022,13 @@
 "no_comercial": false
 },
 {
+"font": "Ajuntament de Sant Julià de Ramis",
+"web": "https://www.santjuliaderamis.cat/",
+"activitats": 7,
+"local": true,
+"no_comercial": false
+},
+{
 "font": "Ajuntament de Sant Julià de Vilatorta",
 "web": "https://www.vilatorta.cat/",
 "activitats": 34,
@@ -1094,7 +1101,7 @@
 {
 "font": "Ajuntament de Sant Quirze del Vallès",
 "web": "https://www.santquirzevalles.cat/",
-"activitats": 102,
+"activitats": 103,
 "local": true,
 "no_comercial": false
 },
@@ -1213,7 +1220,7 @@
 {
 "font": "Ajuntament de Sitges",
 "web": "https://www.sitges.cat/",
-"activitats": 79,
+"activitats": 81,
 "local": true,
 "no_comercial": false
 },
@@ -1234,7 +1241,7 @@
 {
 "font": "Ajuntament de Sort",
 "web": "https://sort.cat",
-"activitats": 13,
+"activitats": 14,
 "local": true,
 "no_comercial": false
 },
@@ -1255,7 +1262,7 @@
 {
 "font": "Ajuntament de Tàrrega",
 "web": "https://www.tarrega.cat/",
-"activitats": 64,
+"activitats": 65,
 "local": true,
 "no_comercial": false
 },
@@ -1304,7 +1311,7 @@
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 79,
+"activitats": 83,
 "local": true,
 "no_comercial": false
 },
@@ -1549,7 +1556,7 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 263,
+"activitats": 268,
 "local": false,
 "no_comercial": false
 },
