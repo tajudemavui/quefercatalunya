@@ -72,7 +72,7 @@
 {
 "font": "Ajuntament d'Esparreguera",
 "web": "https://www.esparreguera.cat/",
-"activitats": 38,
+"activitats": 39,
 "local": true,
 "no_comercial": false
 },
@@ -520,7 +520,7 @@
 {
 "font": "Ajuntament de Girona",
 "web": "https://web.girona.cat/",
-"activitats": 636,
+"activitats": 642,
 "local": true,
 "no_comercial": false
 },
@@ -660,7 +660,7 @@
 {
 "font": "Ajuntament de Lloret de Mar",
 "web": "https://www.lloret.cat/ca",
-"activitats": 44,
+"activitats": 45,
 "local": true,
 "no_comercial": false
 },
@@ -884,7 +884,7 @@
 {
 "font": "Ajuntament de Ripollet",
 "web": "https://www.ripollet.cat/",
-"activitats": 104,
+"activitats": 105,
 "local": true,
 "no_comercial": false
 },
@@ -919,7 +919,7 @@
 {
 "font": "Ajuntament de Sant Andreu de la Barca",
 "web": "https://www.sabarca.cat/",
-"activitats": 34,
+"activitats": 35,
 "local": true,
 "no_comercial": false
 },
@@ -1220,7 +1220,7 @@
 {
 "font": "Ajuntament de Sitges",
 "web": "https://www.sitges.cat/",
-"activitats": 81,
+"activitats": 82,
 "local": true,
 "no_comercial": false
 },
@@ -1262,7 +1262,7 @@
 {
 "font": "Ajuntament de Tàrrega",
 "web": "https://www.tarrega.cat/",
-"activitats": 65,
+"activitats": 71,
 "local": true,
 "no_comercial": false
 },
@@ -1556,7 +1556,7 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 268,
+"activitats": 270,
 "local": false,
 "no_comercial": false
 },
