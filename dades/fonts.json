@@ -520,7 +520,7 @@
 {
 "font": "Ajuntament de Girona",
 "web": "https://web.girona.cat/",
-"activitats": 642,
+"activitats": 643,
 "local": true,
 "no_comercial": false
 },
@@ -884,7 +884,7 @@
 {
 "font": "Ajuntament de Ripollet",
 "web": "https://www.ripollet.cat/",
-"activitats": 105,
+"activitats": 106,
 "local": true,
 "no_comercial": false
 },
@@ -1220,7 +1220,7 @@
 {
 "font": "Ajuntament de Sitges",
 "web": "https://www.sitges.cat/",
-"activitats": 82,
+"activitats": 83,
 "local": true,
 "no_comercial": false
 },
@@ -1311,7 +1311,7 @@
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 83,
+"activitats": 87,
 "local": true,
 "no_comercial": false
 },
@@ -1556,7 +1556,7 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 270,
+"activitats": 272,
 "local": false,
 "no_comercial": false
 },

@@ -1,45 +1,45 @@
 {
- "actualitzat": "2026-12-25",
- "total": 2361,
+ "actualitzat": "2026-12-26",
+ "total": 2327,
  "global": {
-  "total": 11698,
-  "noves": 19,
-  "actualitzades": 1931,
-  "retirades": 2,
-  "pes_kb": 547
+  "total": 11707,
+  "noves": 9,
+  "actualitzades": 1977,
+  "retirades": 5,
+  "pes_kb": 548
  },
- "duplicats_eliminats": 130,
+ "duplicats_eliminats": 127,
  "per_tipus": {
   "Festa major": 4,
-  "Concert": 360,
-  "Espectacle": 492,
-  "Contacontes": 119,
+  "Concert": 350,
+  "Espectacle": 494,
+  "Contacontes": 120,
   "Correbars": 0,
   "Festa alternativa": 0,
   "Concurs": 12,
-  "Cultura popular": 312,
+  "Cultura popular": 305,
   "Festival": 36,
   "Fira": 31,
   "Exposició": 213,
-  "Ball": 33,
+  "Ball": 32,
   "Cinema": 54,
   "Tallers": 34,
   "Visites i sortides": 69,
   "Xerrades i llibres": 94,
-  "Altres": 498
+  "Altres": 479
  },
  "per_provincia": {
-  "Barcelona": 1734,
-  "Girona": 383,
-  "Tarragona": 134,
-  "Lleida": 110
+  "Barcelona": 1693,
+  "Girona": 385,
+  "Tarragona": 140,
+  "Lleida": 109
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
    "no_cultural": 8,
-   "ok": 953,
+   "ok": 949,
    "massa_llarga": 129,
    "sense_ubicacio": 6
   },
@@ -100,17 +100,24 @@
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "ok": 16,
+   "ok": 15,
    "sense_tipus": 5,
    "no_cultural": 1
   },
   {
    "font": "Ajuntament de Sort",
-   "estat": "correcta"
+   "estat": "correcta",
+   "ok": 3,
+   "fora_de_dates": 5,
+   "sense_tipus": 1
   },
   {
    "font": "Ajuntament d'Amposta",
-   "estat": "correcta"
+   "estat": "correcta",
+   "fora_de_dates": 9,
+   "sense_tipus": 24,
+   "ok": 15,
+   "massa_llarga": 2
   },
   {
    "font": "Ajuntament de Cervera",
@@ -143,8 +150,8 @@
   {
    "font": "Ajuntament de Castellar del Vallès",
    "estat": "correcta",
-   "sense_tipus": 33,
-   "ok": 44,
+   "sense_tipus": 30,
+   "ok": 42,
    "fora_de_dates": 1,
    "massa_llarga": 2
   },
@@ -159,12 +166,12 @@
    "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
    "estat": "correcta",
    "ok": 1,
-   "sense_ubicacio": 10
+   "sense_ubicacio": 11
   },
   {
    "font": "SomSardana (Confederació Sardanista de Catalunya)",
    "estat": "correcta",
-   "ok": 97,
+   "ok": 93,
    "sense_ubicacio": 6
   },
   {
@@ -176,9 +183,9 @@
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "no_cultural": 45,
-   "ok": 248,
-   "fora_de_dates": 298,
+   "no_cultural": 53,
+   "ok": 279,
+   "fora_de_dates": 2112,
    "massa_llarga": 5
   }
  ]
