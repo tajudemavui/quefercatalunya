@@ -30,7 +30,7 @@
 {
 "font": "Ajuntament d'Amposta",
 "web": "https://amposta.cat/",
-"activitats": 77,
+"activitats": 78,
 "local": true,
 "no_comercial": false
 },
@@ -177,7 +177,7 @@
 {
 "font": "Ajuntament de Barberà del Vallès",
 "web": "https://www.bdv.cat/",
-"activitats": 60,
+"activitats": 61,
 "local": true,
 "no_comercial": false
 },
@@ -520,7 +520,7 @@
 {
 "font": "Ajuntament de Girona",
 "web": "https://web.girona.cat/",
-"activitats": 643,
+"activitats": 644,
 "local": true,
 "no_comercial": false
 },
@@ -639,7 +639,7 @@
 {
 "font": "Ajuntament de Lleida",
 "web": "https://www.paeria.cat/",
-"activitats": 14,
+"activitats": 15,
 "local": true,
 "no_comercial": false
 },
@@ -716,7 +716,7 @@
 {
 "font": "Ajuntament de Mataró",
 "web": "https://www.mataro.cat/",
-"activitats": 137,
+"activitats": 138,
 "local": true,
 "no_comercial": false
 },
@@ -884,7 +884,7 @@
 {
 "font": "Ajuntament de Ripollet",
 "web": "https://www.ripollet.cat/",
-"activitats": 106,
+"activitats": 109,
 "local": true,
 "no_comercial": false
 },
@@ -919,7 +919,7 @@
 {
 "font": "Ajuntament de Sant Andreu de la Barca",
 "web": "https://www.sabarca.cat/",
-"activitats": 35,
+"activitats": 36,
 "local": true,
 "no_comercial": false
 },
@@ -940,7 +940,7 @@
 {
 "font": "Ajuntament de Sant Boi de Llobregat",
 "web": "https://www.santboi.cat/",
-"activitats": 57,
+"activitats": 59,
 "local": true,
 "no_comercial": false
 },
@@ -1101,7 +1101,7 @@
 {
 "font": "Ajuntament de Sant Quirze del Vallès",
 "web": "https://www.santquirzevalles.cat/",
-"activitats": 103,
+"activitats": 104,
 "local": true,
 "no_comercial": false
 },
@@ -1311,7 +1311,7 @@
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 87,
+"activitats": 90,
 "local": true,
 "no_comercial": false
 },
@@ -1556,7 +1556,7 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 272,
+"activitats": 273,
 "local": false,
 "no_comercial": false
 },
