@@ -1,46 +1,46 @@
 {
- "actualitzat": "2027-01-01",
- "total": 2184,
+ "actualitzat": "2027-01-02",
+ "total": 2097,
  "global": {
-  "total": 12230,
-  "noves": 71,
-  "actualitzades": 1756,
-  "retirades": 7,
-  "pes_kb": 571
+  "total": 12264,
+  "noves": 34,
+  "actualitzades": 1729,
+  "retirades": 10,
+  "pes_kb": 572
  },
- "duplicats_eliminats": 131,
+ "duplicats_eliminats": 128,
  "per_tipus": {
   "Festa major": 5,
-  "Concert": 347,
-  "Espectacle": 474,
+  "Concert": 327,
+  "Espectacle": 467,
   "Contacontes": 137,
   "Correbars": 0,
   "Festa alternativa": 0,
-  "Concurs": 14,
-  "Cultura popular": 291,
-  "Festival": 25,
+  "Concurs": 13,
+  "Cultura popular": 247,
+  "Festival": 24,
   "Fira": 28,
-  "Exposició": 196,
-  "Ball": 32,
-  "Cinema": 65,
+  "Exposició": 197,
+  "Ball": 27,
+  "Cinema": 64,
   "Tallers": 25,
-  "Visites i sortides": 62,
+  "Visites i sortides": 63,
   "Xerrades i llibres": 114,
-  "Altres": 369
+  "Altres": 359
  },
  "per_provincia": {
-  "Barcelona": 1595,
-  "Girona": 360,
-  "Tarragona": 135,
-  "Lleida": 94
+  "Barcelona": 1527,
+  "Girona": 346,
+  "Tarragona": 134,
+  "Lleida": 90
  },
  "fonts": [
   {
    "font": "Agenda Cultural de Catalunya (Generalitat)",
    "estat": "correcta",
-   "ok": 845,
-   "massa_llarga": 119,
    "no_cultural": 8,
+   "ok": 832,
+   "massa_llarga": 119,
    "sense_ubicacio": 5
   },
   {
@@ -77,7 +77,7 @@
   {
    "font": "Ajuntament de Girona",
    "estat": "correcta",
-   "sense_tipus": 472,
+   "sense_tipus": 470,
    "ok": 309,
    "no_cultural": 11,
    "massa_llarga": 7
@@ -85,8 +85,8 @@
   {
    "font": "Ajuntament d'Olot",
    "estat": "correcta",
-   "ok": 136,
    "sense_tipus": 32,
+   "ok": 134,
    "fora_de_dates": 21,
    "no_cultural": 7
   },
@@ -94,14 +94,15 @@
    "font": "Ajuntament de Lloret de Mar",
    "estat": "correcta",
    "fora_de_dates": 6,
-   "ok": 11,
-   "sense_tipus": 13
+   "sense_tipus": 14,
+   "ok": 9,
+   "no_cultural": 1
   },
   {
    "font": "Ajuntament de Tàrrega",
    "estat": "correcta",
-   "sense_tipus": 5,
-   "ok": 16,
+   "sense_tipus": 4,
+   "ok": 13,
    "no_cultural": 1
   },
   {
@@ -116,25 +117,15 @@
   },
   {
    "font": "Ajuntament de Cervera",
-   "estat": "correcta",
-   "sense_tipus": 13,
-   "ok": 2
+   "estat": "correcta"
   },
   {
    "font": "Ajuntament de Tarragona",
-   "estat": "correcta",
-   "fora_de_dates": 73836,
-   "massa_llarga": 34,
-   "sense_tipus": 36,
-   "no_cultural": 9,
-   "ok": 30
+   "estat": "error: HTTP Error 502: Bad Gateway"
   },
   {
    "font": "Ajuntament de Sant Feliu de Llobregat",
-   "estat": "correcta",
-   "sense_tipus": 19,
-   "ok": 171,
-   "no_cultural": 20
+   "estat": "error: HTTP Error 502: Bad Gateway"
   },
   {
    "font": "Ajuntament de Gavà",
@@ -145,29 +136,23 @@
   },
   {
    "font": "Ajuntament de Castellar del Vallès",
-   "estat": "correcta",
-   "sense_tipus": 24,
-   "ok": 24,
-   "fora_de_dates": 1,
-   "massa_llarga": 1
+   "estat": "error: HTTP Error 502: Bad Gateway"
   },
   {
    "font": "Consell Comarcal del Pla d'Urgell",
-   "estat": "correcta",
-   "fora_de_dates": 23,
-   "ok": 2
+   "estat": "error: HTTP Error 502: Bad Gateway"
   },
   {
    "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
    "estat": "correcta",
-   "ok": 2,
-   "sense_ubicacio": 10
+   "ok": 25,
+   "sense_ubicacio": 13
   },
   {
    "font": "SomSardana (Confederació Sardanista de Catalunya)",
    "estat": "correcta",
-   "ok": 103,
-   "sense_ubicacio": 10
+   "ok": 82,
+   "sense_ubicacio": 7
   },
   {
    "font": "Joventuts Musicals de Catalunya",
@@ -178,9 +163,9 @@
   {
    "font": "Webs municipals (directori)",
    "estat": "correcta",
-   "fora_de_dates": 279,
+   "fora_de_dates": 283,
    "ok": 287,
-   "no_cultural": 46,
+   "no_cultural": 43,
    "massa_llarga": 3
   }
  ]

@@ -2,7 +2,7 @@
 {
 "font": "Agenda Cultural de Catalunya (Generalitat)",
 "web": "https://agenda.cultura.gencat.cat/",
-"activitats": 2190,
+"activitats": 2194,
 "local": false,
 "no_comercial": false
 },
@@ -926,7 +926,7 @@
 {
 "font": "Ajuntament de Sant Andreu de la Barca",
 "web": "https://www.sabarca.cat/",
-"activitats": 39,
+"activitats": 40,
 "local": true,
 "no_comercial": false
 },
@@ -1108,7 +1108,7 @@
 {
 "font": "Ajuntament de Sant Quirze del Vallès",
 "web": "https://www.santquirzevalles.cat/",
-"activitats": 114,
+"activitats": 115,
 "local": true,
 "no_comercial": false
 },
@@ -1227,7 +1227,7 @@
 {
 "font": "Ajuntament de Sitges",
 "web": "https://www.sitges.cat/",
-"activitats": 89,
+"activitats": 90,
 "local": true,
 "no_comercial": false
 },
@@ -1255,7 +1255,7 @@
 {
 "font": "Ajuntament de Taradell",
 "web": "https://www.taradell.cat/",
-"activitats": 24,
+"activitats": 25,
 "local": true,
 "no_comercial": false
 },
@@ -1318,7 +1318,7 @@
 {
 "font": "Ajuntament de Tortosa",
 "web": "https://www2.tortosa.cat/",
-"activitats": 94,
+"activitats": 95,
 "local": true,
 "no_comercial": false
 },
@@ -1577,14 +1577,14 @@
 {
 "font": "SomSardana (Confederació Sardanista de Catalunya)",
 "web": "https://somsardana.cat/",
-"activitats": 301,
+"activitats": 304,
 "local": false,
 "no_comercial": false
 },
 {
 "font": "Xarxa de Teatres d'Ateneus de Catalunya (XTAC)",
 "web": "https://xtac.ateneus.cat/",
-"activitats": 7,
+"activitats": 29,
 "local": false,
 "no_comercial": false
 }
